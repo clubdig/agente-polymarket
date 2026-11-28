@@ -743,23 +743,23 @@
     }
   },
   "december|interest|meeting": {
-    "ts": 1795835273.0600457,
+    "ts": 1795899192.4340725,
     "resultado": {
-      "n": 37,
-      "score": -0.014,
-      "z": 0.0,
+      "n": 38,
+      "score": -0.0,
+      "z": -0.0,
       "p": 0.5,
-      "confianca": 0.25,
+      "confianca": 0.0,
       "top": [
+        {
+          "fonte": "news",
+          "score": 1.2,
+          "texto": "What is the relationship between inflation, interest rates, and economic growth, and what does it mean for the new Federal Reserve chair? - Equitable Growth"
+        },
         {
           "fonte": "hn",
           "score": -0.8,
           "texto": "Stop the Hemp Ban Before December 11th – U.S. Hemp Roundtable "
-        },
-        {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "Canadian dollar holds on to weekly gain as investors bet on December rate hike - Reuters"
         },
         {
           "fonte": "hn",
@@ -774,17 +774,9 @@
         {
           "fonte": "news",
           "score": 0.0,
-          "texto": "South Korea’s central bank raises key interest rate to fight inflation - AP News"
+          "texto": "Man killed in Arlington shooting after noise complaint; people of interest detained: JSO - News4JAX"
         }
-      ],
-      "llm": {
-        "p": 0.5,
-        "confianca": 0.25,
-        "forca": "fraca",
-        "motivo": "As notícias fornecidas não contêm informações sobre decisões ou taxas de juros do Federal Reserve para dezembro de 2026.",
-        "n": 25,
-        "modelo": "gemini-3.8-flash"
-      }
+      ]
     }
   },
   "election|presidential|vance": {
@@ -2486,6 +2478,43 @@
           "fonte": "news",
           "score": 0.5,
           "texto": "Spanish prime minister Pedro Sánchez confident of election victory despite polls – as it happened - The Guardian"
+        }
+      ]
+    }
+  },
+  "launch|predict.fun": {
+    "ts": 1795898975.9593093,
+    "resultado": {
+      "n": 29,
+      "score": 0.055,
+      "z": 0.093,
+      "p": 0.5425,
+      "confianca": 0.046,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": 0.8,
+          "texto": "ESO statement on approval of launch of one million space data centres "
+        },
+        {
+          "fonte": "news",
+          "score": 0.8,
+          "texto": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study - Neuralink"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.7,
+          "texto": "GTA 6 crashes into top end of music chart after its record launch "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Santa returns to Bear Plaza to launch New Bern s Beary Merry Christmas season - WCTI"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"predict.fun\" - Google News"
         }
       ]
     }
