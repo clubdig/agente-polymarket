@@ -2438,18 +2438,23 @@
     }
   },
   "minister|nchez|pedro": {
-    "ts": 1795917413.7609038,
+    "ts": 1795977345.8730426,
     "resultado": {
-      "n": 29,
-      "score": -0.01,
-      "z": -0.015,
-      "p": 0.4927,
-      "confianca": 0.007,
+      "n": 31,
+      "score": -0.048,
+      "z": -0.065,
+      "p": 0.4695,
+      "confianca": 0.033,
       "top": [
         {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Senior UK minister warns of risk of more cyber-attacks amid welfare hack fallout "
+        },
+        {
           "fonte": "news",
-          "score": -0.8,
-          "texto": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout - Al Jazeera"
+          "score": -1.0,
+          "texto": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout - The Guardian"
         },
         {
           "fonte": "hn",
@@ -2465,11 +2470,6 @@
           "fonte": "news",
           "score": 0.5,
           "texto": "Spanish prime minister Pedro Sánchez confident of election victory despite polls – as it happened - The Guardian"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Natural England objected to datacentre. … Ministers threatened to abolish it "
         }
       ]
     }
@@ -2507,6 +2507,43 @@
           "fonte": "news",
           "score": 0.0,
           "texto": "Predict.fun PREDICT (PREDICT-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia"
+        }
+      ]
+    }
+  },
+  "alberto|minister|prime": {
+    "ts": 1795977573.3747344,
+    "resultado": {
+      "n": 28,
+      "score": -0.046,
+      "z": -0.062,
+      "p": 0.471,
+      "confianca": 0.031,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Senior UK minister warns of risk of more cyber-attacks amid welfare hack fallout "
+        },
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout - The Guardian"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "Dutch foreign minister urges U.S. to drop proposed restrictions on ASML in China "
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime - Phoronix"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "‘Coach Prime’ responds to firing rumors after season-ending win vs. UCF - AL.com"
         }
       ]
     }
