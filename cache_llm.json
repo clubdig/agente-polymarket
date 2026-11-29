@@ -780,13 +780,13 @@
     }
   },
   "election|presidential|vance": {
-    "ts": 1793324424.6080134,
+    "ts": 1795917314.7022517,
     "resultado": {
-      "n": 33,
-      "score": 0.055,
-      "z": 0.0,
-      "p": 0.5,
-      "confianca": 0.25,
+      "n": 34,
+      "score": 0.109,
+      "z": 0.251,
+      "p": 0.6004,
+      "confianca": 0.126,
       "top": [
         {
           "fonte": "hn",
@@ -799,29 +799,21 @@
           "texto": "Lula wins election after final votes tallied "
         },
         {
-          "fonte": "news",
-          "score": 0.8,
-          "texto": "Brazil election: Lula wins runoff vote but Bolsonaro rejects results - as it happened - Reuters"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "What we know of Vance’s letter to Rezaei, as Trump warns Gulf to ‘prepare’ - Al Jazeera"
-        },
-        {
           "fonte": "hn",
-          "score": 0.0,
-          "texto": "Show HN: U.S. Elections, Campaign Finance and Legislation on a Miller-Column UI ChamberZero has been a long-running personal project. This launch includes a com"
+          "score": 0.7,
+          "texto": "US Democrats Win Enough Seats Nationwide to End Presidential Electoral College "
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "5 Democrats most likely to win the presidential nomination in 2028 - The Hill"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "U.S. House Elections 2026 Live Results: Democrats Win Control - NBC News"
         }
-      ],
-      "llm": {
-        "p": 0.5,
-        "confianca": 0.25,
-        "forca": "fraca",
-        "motivo": "As notícias fornecidas não mencionam JD Vance nem trazem informações sobre sua candidatura à eleição presidencial de 2028.",
-        "n": 25,
-        "modelo": "gemini-3.8-flash"
-      }
+      ]
     }
   },
   "kansas|michigan|republicans": {
@@ -2446,23 +2438,18 @@
     }
   },
   "minister|nchez|pedro": {
-    "ts": 1795870012.8977203,
+    "ts": 1795917413.7609038,
     "resultado": {
-      "n": 28,
-      "score": -0.05,
-      "z": -0.073,
-      "p": 0.466,
-      "confianca": 0.037,
+      "n": 29,
+      "score": -0.01,
+      "z": -0.015,
+      "p": 0.4927,
+      "confianca": 0.007,
       "top": [
         {
           "fonte": "news",
-          "score": -1.0,
-          "texto": "Pedro Acosta sends defiant Ducati message as Marc Marquez retires - Crash.net"
-        },
-        {
-          "fonte": "hn",
-          "score": -0.9,
-          "texto": "South Korea education minister resigns over exam cheating scandal "
+          "score": -0.8,
+          "texto": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout - Al Jazeera"
         },
         {
           "fonte": "hn",
@@ -2478,6 +2465,11 @@
           "fonte": "news",
           "score": 0.5,
           "texto": "Spanish prime minister Pedro Sánchez confident of election victory despite polls – as it happened - The Guardian"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Natural England objected to datacentre. … Ministers threatened to abolish it "
         }
       ]
     }
