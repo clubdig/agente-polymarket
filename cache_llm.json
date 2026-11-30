@@ -2208,23 +2208,18 @@
     }
   },
   "democratic|nomination|presidential": {
-    "ts": 1795510097.8547022,
+    "ts": 1796000946.260179,
     "resultado": {
-      "n": 36,
-      "score": 0.1,
-      "z": 0.221,
-      "p": 0.5906,
-      "confianca": 0.111,
+      "n": 28,
+      "score": 0.129,
+      "z": 0.271,
+      "p": 0.6067,
+      "confianca": 0.136,
       "top": [
         {
-          "fonte": "hn",
-          "score": 0.8,
-          "texto": "Trump critic Lula wins reelection in Brazil, securing fourth presidential term "
-        },
-        {
           "fonte": "news",
-          "score": 0.8,
-          "texto": "Hakeem Jeffries overwhelmingly wins House speaker nomination despite threats from ultra-progressives - CNN"
+          "score": 1.5,
+          "texto": "Sarawak state election: GPS wins record 29 seats uncontested on nomination day, as major Peninsular Malaysia parties sit out polls - CNA"
         },
         {
           "fonte": "hn",
@@ -2232,14 +2227,19 @@
           "texto": "US Democrats Win Enough Seats Nationwide to End Presidential Electoral College "
         },
         {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "French hard-left leader Melenchon gains in presidential runoff opinion poll - Reuters"
-        },
-        {
           "fonte": "hn",
           "score": 0.7,
           "texto": "Can AOC win the Democratic nomination? "
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Sally Field is gunning for her 10th Actor Award nomination for ‘Remarkably Bright Creatures’ — and would make history with a win - Gold Derby"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"presidential\" - Google News"
         }
       ]
     }
@@ -2544,6 +2544,43 @@
           "fonte": "news",
           "score": 0.7,
           "texto": "‘Coach Prime’ responds to firing rumors after season-ending win vs. UCF - AL.com"
+        }
+      ]
+    }
+  },
+  "blazers|finals|portland": {
+    "ts": 1796001055.6865776,
+    "resultado": {
+      "n": 23,
+      "score": 0.039,
+      "z": 0.052,
+      "p": 0.5247,
+      "confianca": 0.026,
+      "top": [
+        {
+          "fonte": "news",
+          "score": 0.8,
+          "texto": "Big stage, big wins in WPIAL finals at Acrisure Stadium - Steelers.com"
+        },
+        {
+          "fonte": "news",
+          "score": 0.8,
+          "texto": "Players Championship Finals LIVE! Commentary, updates, scores, results as Martin Schindler wins title - Sky Sports"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "What we learned as Warriors' valiant comeback attempt falls short vs. Blazers - NBC Sports Bay Area & California"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"portland\" - Google News"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "2 hospitalized after shooting in SE Portland - KPTV"
         }
       ]
     }
