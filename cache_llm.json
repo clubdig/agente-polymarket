@@ -267,18 +267,23 @@
     }
   },
   "benjamin|minister|netanyahu": {
-    "ts": 1794138386.8838115,
+    "ts": 1796151000.731919,
     "resultado": {
-      "n": 44,
-      "score": -0.036,
-      "z": -0.094,
-      "p": 0.4571,
-      "confianca": 0.047,
+      "n": 51,
+      "score": -0.067,
+      "z": -0.164,
+      "p": 0.4294,
+      "confianca": 0.082,
       "top": [
         {
           "fonte": "hn",
           "score": -1.0,
-          "texto": "Spanish minister refuses to resign over second major train crash on his watch "
+          "texto": "Senior UK minister warns of risk of more cyber-attacks amid welfare hack fallout "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "Dutch foreign minister urges U.S. to drop proposed restrictions on ASML in China "
         },
         {
           "fonte": "hn",
@@ -286,19 +291,14 @@
           "texto": "Netanyahu Received an Explicit Warning Days Before Oct. 7 "
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "US ending $4 billion in annual aid to Israel after Trump talks with Netanyahu "
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Brazil Police Probe Former Economy Minister Guedes in Crypto Case, Folha Says - Bloomberg"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Netanyahu's party claims election 'stolen' by 'foreign entities' "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Summary of Tonight's Exit Polls – Netanyahu doesn't have a majority "
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "Benjamin Netanyahu criticizes Trump's delay in Iran strike decision as decision not to - The Jerusalem Post"
         }
       ]
     }
@@ -1232,38 +1232,38 @@
     }
   },
   "december|increase|interest": {
-    "ts": 1796087927.3802512,
+    "ts": 1796150864.896048,
     "resultado": {
-      "n": 42,
-      "score": -0.01,
-      "z": -0.023,
-      "p": 0.4887,
-      "confianca": 0.012,
+      "n": 47,
+      "score": 0.003,
+      "z": 0.005,
+      "p": 0.5023,
+      "confianca": 0.002,
       "top": [
         {
-          "fonte": "hn",
-          "score": -0.4,
-          "texto": "Show HN: Advent of AI Security 2026 One OWASP LLM Top 10 risk per door, a new one every two or three days from 1 December to Christmas Eve. Every door ends in a"
+          "fonte": "news",
+          "score": -0.8,
+          "texto": "Concentration and interest rates spurred Indiana bank failure - American Banker"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Update: Google Antigravity ACP \"custom-agent\" reverts 4x price increase https:&#x2F;&#x2F;github.com&#x2F;google-antigravity&#x2F;antigravity-cli&#x2F;issues&#x"
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "RFU losses increase to £12m and lay bare rugby’s stark financial challenges - The Guardian"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Show HN: Do AIs get \"Who wants to be hired?\" authors wrong? Here hundreds of people post their resumes every month in the &quot;Who wants to be hired?&quot; thr"
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Bakersfield hits 1.66 inches of rain in nine hours, shattering December record on day one - KBAK"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "JetBrains Subscription Prices Will Increase on February 1, 2027 "
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Vermont property taxes projected to rise 7.8%, a lower projected increase than last year - VTDigger"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Show HN: My free tools list for grow LinkedIn posts reach This is a list of free tools that can help any software creator increase the reach of their LinkedIn p"
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "China’s GDP Is Expected to Increase 4.5% in 2027 as Export Growth Remains Solid - Goldman Sachs"
         }
       ]
     }
