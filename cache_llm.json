@@ -267,13 +267,13 @@
     }
   },
   "benjamin|minister|netanyahu": {
-    "ts": 1796225443.2630286,
+    "ts": 1796320521.856892,
     "resultado": {
-      "n": 39,
-      "score": -0.062,
-      "z": -0.15,
-      "p": 0.4348,
-      "confianca": 0.075,
+      "n": 43,
+      "score": -0.07,
+      "z": -0.169,
+      "p": 0.4278,
+      "confianca": 0.084,
       "top": [
         {
           "fonte": "hn",
@@ -291,14 +291,14 @@
           "texto": "Netanyahu Received an Explicit Warning Days Before Oct. 7 "
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Netanyahu rival condemns 'Jewish terrorism' after settler attacks "
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live - The Guardian"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Time for a harsh truth: even with Netanyahu gone, the killing won't stop in Gaza "
+          "texto": "Netanyahu rival condemns 'Jewish terrorism' after settler attacks "
         }
       ]
     }
@@ -1867,38 +1867,38 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1796087956.7127078,
+    "ts": 1796320487.779997,
     "resultado": {
-      "n": 39,
-      "score": -0.008,
-      "z": -0.013,
-      "p": 0.4938,
-      "confianca": 0.006,
+      "n": 38,
+      "score": -0.05,
+      "z": -0.075,
+      "p": 0.4651,
+      "confianca": 0.038,
       "top": [
         {
-          "fonte": "news",
-          "score": 0.9,
-          "texto": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - CoinDesk"
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Bitcoin plunges 13% as quantum security worries grow "
         },
         {
           "fonte": "hn",
-          "score": -0.7,
-          "texto": "Bitcoin falls to its lowest in two years "
+          "score": 0.8,
+          "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday "
+        },
+        {
+          "fonte": "news",
+          "score": 0.8,
+          "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ"
         },
         {
           "fonte": "news",
           "score": -0.7,
-          "texto": "Michael Saylor's Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions - The Block"
+          "texto": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates - WSJ"
         },
         {
           "fonte": "news",
           "score": 0.6,
-          "texto": "Cathie Wood sends strong message on AI threats to Bitcoin - Yahoo Finance Singapore"
-        },
-        {
-          "fonte": "hn",
-          "score": -0.4,
-          "texto": "Show HN: Advent of AI Security 2026 One OWASP LLM Top 10 risk per door, a new one every two or three days from 1 December to Christmas Eve. Every door ends in a"
+          "texto": "Heavy rain with strong to severe storms possible later in the day on Thursday, December 3 - KNOE"
         }
       ]
     }
