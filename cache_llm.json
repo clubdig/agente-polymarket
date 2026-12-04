@@ -1637,38 +1637,38 @@
     }
   },
   "announced|december|resignation": {
-    "ts": 1795577453.3488767,
+    "ts": 1796410029.0433428,
     "resultado": {
-      "n": 39,
-      "score": -0.036,
-      "z": -0.086,
-      "p": 0.4603,
-      "confianca": 0.043,
+      "n": 40,
+      "score": -0.03,
+      "z": -0.082,
+      "p": 0.4622,
+      "confianca": 0.041,
       "top": [
         {
           "fonte": "news",
-          "score": -0.9,
-          "texto": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback - Forbes"
+          "score": -0.7,
+          "texto": "Auditor reports spending at Arkansas Rehabilitation Services that led to resignation, firings, continuing investigation - The Arkansas Democrat-Gazette"
         },
         {
           "fonte": "hn",
-          "score": -0.8,
-          "texto": "Stop the Hemp Ban Before December 11th – U.S. Hemp Roundtable "
-        },
-        {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "World Record Holders Josh Liendo, Jordan Crooks Announced for Commonwealth Team Members for ISL All-Star Match - SwimSwam"
-        },
-        {
-          "fonte": "hn",
-          "score": -0.4,
-          "texto": "Show HN: Advent of AI Security 2026 One OWASP LLM Top 10 risk per door, a new one every two or three days from 1 December to Christmas Eve. Every door ends in a"
+          "score": -0.5,
+          "texto": "When your kids cut snowflakes this December, teach them prime factorization "
         },
         {
           "fonte": "hn",
           "score": 0.0,
           "texto": "Jensen Huang's 'Lying' Alarmed Nvidia Board Ahead of His Resignation "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Nvidia closes lower ahead of earnings as company reels from Huang resignation "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Jensen Huang says he’s open to returning in first statement since resignation "
         }
       ]
     }
@@ -2573,6 +2573,43 @@
           "fonte": "news",
           "score": 0.0,
           "texto": "2 hospitalized after shooting in SE Portland - KPTV"
+        }
+      ]
+    }
+  },
+  "bitcoin|move|satoshi": {
+    "ts": 1796410031.9823554,
+    "resultado": {
+      "n": 45,
+      "score": -0.124,
+      "z": -0.238,
+      "p": 0.4039,
+      "confianca": 0.119,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -1.3,
+          "texto": "Bitcoin drops to 2 year low after NSA warns AI discoveries threaten cryptography "
+        },
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Bitcoin plunges 13% as quantum security worries grow "
+        },
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash - Bitcoin Magazine"
+        },
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case' - Decrypt"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.8,
+          "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday "
         }
       ]
     }
