@@ -1232,23 +1232,18 @@
     }
   },
   "december|increase|interest": {
-    "ts": 1796225410.3978038,
+    "ts": 1796376927.1290467,
     "resultado": {
       "n": 46,
-      "score": 0.002,
-      "z": 0.005,
-      "p": 0.5024,
-      "confianca": 0.002,
+      "score": -0.022,
+      "z": -0.044,
+      "p": 0.479,
+      "confianca": 0.022,
       "top": [
         {
           "fonte": "news",
-          "score": 1.3,
-          "texto": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "December Android Drop: Share moments with tap to share, video maker, and more - blog.google"
+          "score": -0.5,
+          "texto": "State comptroller tells MLGW it needs to cut costs, increase rates, or both - Action News 5"
         },
         {
           "fonte": "hn",
@@ -1258,12 +1253,17 @@
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Engineers got superpowers, not the other way around I recently realized an increase of customers thinking they can do&#x2F;handle all the work&#x2F;load by them"
+          "texto": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Show HN: Create a system prompt tailored for how your mind works Hey HN,<p>Like many, I&#x27;m worried about the atrophying effect that LLMs are having on our i"
+          "texto": "Show HN: HashCortx surpasses 400 dmg and exe downloads on GitHub releases Hashcortx hits a new milestone as users gave it some trust and started actually using "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Slitting organ donors' necks will not increase trust in transplant system "
         }
       ]
     }
@@ -1867,14 +1867,19 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1796320487.779997,
+    "ts": 1796376817.3587298,
     "resultado": {
-      "n": 38,
-      "score": -0.05,
-      "z": -0.075,
-      "p": 0.4651,
-      "confianca": 0.038,
+      "n": 29,
+      "score": -0.09,
+      "z": -0.161,
+      "p": 0.4307,
+      "confianca": 0.08,
       "top": [
+        {
+          "fonte": "hn",
+          "score": -1.3,
+          "texto": "Bitcoin drops to 2 year low after NSA warns AI discoveries threaten cryptography "
+        },
         {
           "fonte": "hn",
           "score": -1.0,
@@ -1886,19 +1891,14 @@
           "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday "
         },
         {
-          "fonte": "news",
-          "score": 0.8,
-          "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ"
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "U.S. quantum security warning could put Bitcoin's math to the test "
         },
         {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates - WSJ"
-        },
-        {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "Heavy rain with strong to severe storms possible later in the day on Thursday, December 3 - KNOE"
+          "fonte": "hn",
+          "score": -0.5,
+          "texto": "When your kids cut snowflakes this December, teach them prime factorization "
         }
       ]
     }
