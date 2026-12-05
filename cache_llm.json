@@ -1637,18 +1637,18 @@
     }
   },
   "announced|december|resignation": {
-    "ts": 1796410029.0433428,
+    "ts": 1796465895.1197805,
     "resultado": {
-      "n": 40,
-      "score": -0.03,
-      "z": -0.082,
-      "p": 0.4622,
-      "confianca": 0.041,
+      "n": 41,
+      "score": 0.005,
+      "z": 0.013,
+      "p": 0.5065,
+      "confianca": 0.007,
       "top": [
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "Auditor reports spending at Arkansas Rehabilitation Services that led to resignation, firings, continuing investigation - The Arkansas Democrat-Gazette"
+          "score": 0.7,
+          "texto": "Shanghai Breaks Century-Old Temperature Record for December - Bloomberg.com"
         },
         {
           "fonte": "hn",
@@ -2578,13 +2578,13 @@
     }
   },
   "bitcoin|move|satoshi": {
-    "ts": 1796410031.9823554,
+    "ts": 1796465892.0933545,
     "resultado": {
-      "n": 45,
-      "score": -0.124,
-      "z": -0.238,
-      "p": 0.4039,
-      "confianca": 0.119,
+      "n": 52,
+      "score": -0.121,
+      "z": -0.257,
+      "p": 0.3978,
+      "confianca": 0.129,
       "top": [
         {
           "fonte": "hn",
@@ -2594,22 +2594,22 @@
         {
           "fonte": "hn",
           "score": -1.0,
-          "texto": "Bitcoin plunges 13% as quantum security worries grow "
+          "texto": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption "
         },
         {
           "fonte": "news",
           "score": -1.0,
-          "texto": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash - Bitcoin Magazine"
+          "texto": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’ - Fast Company"
         },
         {
           "fonte": "news",
-          "score": -1.0,
-          "texto": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case' - Decrypt"
-        },
-        {
-          "fonte": "hn",
           "score": 0.8,
-          "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday "
+          "texto": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto - CNN"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto's Coins - 24/7 Wall St."
         }
       ]
     }
