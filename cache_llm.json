@@ -1232,18 +1232,18 @@
     }
   },
   "december|increase|interest": {
-    "ts": 1796376927.1290467,
+    "ts": 1796434535.810776,
     "resultado": {
-      "n": 46,
+      "n": 50,
       "score": -0.022,
       "z": -0.044,
-      "p": 0.479,
+      "p": 0.4787,
       "confianca": 0.022,
       "top": [
         {
           "fonte": "news",
-          "score": -0.5,
-          "texto": "State comptroller tells MLGW it needs to cut costs, increase rates, or both - Action News 5"
+          "score": -0.6,
+          "texto": "What does the weak jobs report mean for interest rates? Experts weigh in - ABC News - Breaking News, Latest News and Videos"
         },
         {
           "fonte": "hn",
@@ -1253,17 +1253,17 @@
         {
           "fonte": "hn",
           "score": 0.0,
+          "texto": "Malaysia increased load connection charge for new datacenters by 10x "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "AI Deactivation Reduces Loneliness and Increases Social Interaction "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
           "texto": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Show HN: HashCortx surpasses 400 dmg and exe downloads on GitHub releases Hashcortx hits a new milestone as users gave it some trust and started actually using "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Slitting organ donors' necks will not increase trust in transplant system "
         }
       ]
     }
@@ -1867,14 +1867,19 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1796376817.3587298,
+    "ts": 1796434538.6990342,
     "resultado": {
-      "n": 29,
-      "score": -0.09,
-      "z": -0.161,
-      "p": 0.4307,
-      "confianca": 0.08,
+      "n": 40,
+      "score": -0.138,
+      "z": -0.264,
+      "p": 0.3956,
+      "confianca": 0.132,
       "top": [
+        {
+          "fonte": "news",
+          "score": -1.4,
+          "texto": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan - CoinDesk"
+        },
         {
           "fonte": "hn",
           "score": -1.3,
@@ -1886,19 +1891,14 @@
           "texto": "Bitcoin plunges 13% as quantum security worries grow "
         },
         {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance"
+        },
+        {
           "fonte": "hn",
           "score": 0.8,
           "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday "
-        },
-        {
-          "fonte": "hn",
-          "score": -0.6,
-          "texto": "U.S. quantum security warning could put Bitcoin's math to the test "
-        },
-        {
-          "fonte": "hn",
-          "score": -0.5,
-          "texto": "When your kids cut snowflakes this December, teach them prime factorization "
         }
       ]
     }
