@@ -267,13 +267,13 @@
     }
   },
   "benjamin|minister|netanyahu": {
-    "ts": 1796320521.856892,
+    "ts": 1796582331.649344,
     "resultado": {
-      "n": 43,
-      "score": -0.07,
-      "z": -0.169,
-      "p": 0.4278,
-      "confianca": 0.084,
+      "n": 52,
+      "score": -0.056,
+      "z": -0.139,
+      "p": 0.4388,
+      "confianca": 0.07,
       "top": [
         {
           "fonte": "hn",
@@ -281,9 +281,9 @@
           "texto": "Senior UK minister warns of risk of more cyber-attacks amid welfare hack fallout "
         },
         {
-          "fonte": "news",
-          "score": -0.8,
-          "texto": "Benjamin Field murder retrial to go ahead after CPS appeal fails - BBC"
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "Dutch foreign minister urges U.S. to drop proposed restrictions on ASML in China "
         },
         {
           "fonte": "hn",
@@ -293,7 +293,7 @@
         {
           "fonte": "news",
           "score": -0.6,
-          "texto": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live - The Guardian"
+          "texto": "German Defense Minister Warns U.S. Against Embracing Putin’s Vision for Europe - WSJ"
         },
         {
           "fonte": "hn",
@@ -2578,13 +2578,13 @@
     }
   },
   "bitcoin|move|satoshi": {
-    "ts": 1796520633.7292614,
+    "ts": 1796582327.8932388,
     "resultado": {
-      "n": 52,
-      "score": -0.1,
-      "z": -0.213,
-      "p": 0.4121,
-      "confianca": 0.107,
+      "n": 54,
+      "score": -0.08,
+      "z": -0.168,
+      "p": 0.4279,
+      "confianca": 0.084,
       "top": [
         {
           "fonte": "hn",
@@ -2594,22 +2594,22 @@
         {
           "fonte": "news",
           "score": -1.0,
-          "texto": "MSTR Stock: Bitcoin Crash Jolts Strategy Out Of Digital Credit Fantasy - Investor's Business Daily"
+          "texto": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week - CoinDesk"
         },
         {
           "fonte": "news",
-          "score": 0.8,
-          "texto": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto - CNN"
+          "score": -1.0,
+          "texto": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’ - Fast Company"
         },
         {
           "fonte": "news",
           "score": -0.7,
-          "texto": "Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto's Coins - 24/7 Wall St."
+          "texto": "Trump Media faces $25 million margin call after Bitcoin drop, report says - Mashable"
         },
         {
-          "fonte": "hn",
-          "score": -0.7,
-          "texto": "Bitcoin drops below $50k on fears AI will crack its encryption "
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC"
         }
       ]
     }
