@@ -1232,14 +1232,19 @@
     }
   },
   "december|increase|interest": {
-    "ts": 1796551102.2410896,
+    "ts": 1796605266.5877872,
     "resultado": {
-      "n": 49,
-      "score": 0.022,
-      "z": 0.057,
-      "p": 0.5268,
+      "n": 48,
+      "score": -0.023,
+      "z": -0.056,
+      "p": 0.4735,
       "confianca": 0.028,
       "top": [
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Bexar County deputies to increase patrols after deadly crash along State Highway 211 - KSAT"
+        },
         {
           "fonte": "hn",
           "score": 0.9,
@@ -1247,23 +1252,18 @@
         },
         {
           "fonte": "news",
-          "score": 0.8,
-          "texto": "Rate increase for Peoples Gas approved in Pennsylvania, though not as much as company requested - CBS News"
+          "score": -0.5,
+          "texto": "Iowa nutrition experts react to federal proposal to increase protein, cut sugar in school lunches - KCRG"
         },
         {
           "fonte": "news",
-          "score": -0.6,
-          "texto": "What does the weak jobs report mean for interest rates? Experts weigh in - ABC News - Breaking News, Latest News and Videos"
+          "score": -0.5,
+          "texto": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence' - Fox Business"
         },
         {
           "fonte": "hn",
           "score": 0.0,
           "texto": "Exercise may increase muscle size primarily by reducing protein breakdown "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "OpenHands Cloud Security Incident (Dec 3, 2026) A new day, a new incident!<p>OpenHands notified users via email about a security breach involving multiple zero-"
         }
       ]
     }
@@ -2647,6 +2647,43 @@
           "fonte": "news",
           "score": 0.8,
           "texto": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto - CNN"
+        }
+      ]
+    }
+  },
+  "against|december|military": {
+    "ts": 1796605239.4050176,
+    "resultado": {
+      "n": 59,
+      "score": -0.066,
+      "z": -0.148,
+      "p": 0.4355,
+      "confianca": 0.074,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Google DeepMind Staffers Quit over Military AI as Drone CEO Warns of Risk "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.9,
+          "texto": "Can you beat 10 minutes on the 5th of December? "
+        },
+        {
+          "fonte": "news",
+          "score": -0.8,
+          "texto": "ASU fraternity leaders push back against deferred Greek life recruitment ban - FOX 10 Phoenix"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Ukraine's military losses fell by 25% over past 4 months, army chief Drapatyi says - The Kyiv Independent"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Mack Wilson Sr.'s second INT against Joe Milton III seals Cardinals' Week 13 win over Eagles - NFL.com"
         }
       ]
     }
