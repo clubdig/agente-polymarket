@@ -1232,19 +1232,14 @@
     }
   },
   "december|increase|interest": {
-    "ts": 1796605266.5877872,
+    "ts": 1796686699.297232,
     "resultado": {
-      "n": 48,
-      "score": -0.023,
-      "z": -0.056,
-      "p": 0.4735,
-      "confianca": 0.028,
+      "n": 45,
+      "score": 0.031,
+      "z": 0.083,
+      "p": 0.5382,
+      "confianca": 0.041,
       "top": [
-        {
-          "fonte": "news",
-          "score": -1.0,
-          "texto": "Bexar County deputies to increase patrols after deadly crash along State Highway 211 - KSAT"
-        },
         {
           "fonte": "hn",
           "score": 0.9,
@@ -1252,18 +1247,23 @@
         },
         {
           "fonte": "news",
-          "score": -0.5,
-          "texto": "Iowa nutrition experts react to federal proposal to increase protein, cut sugar in school lunches - KCRG"
-        },
-        {
-          "fonte": "news",
-          "score": -0.5,
-          "texto": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence' - Fox Business"
+          "score": 0.5,
+          "texto": "Increase in minimum wage in Santa Fe County could force rural restaurants to operate in higher costs - KRQE"
         },
         {
           "fonte": "hn",
           "score": 0.0,
           "texto": "Exercise may increase muscle size primarily by reducing protein breakdown "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "OpenHands Cloud Security Incident (Dec 3, 2026) A new day, a new incident!<p>OpenHands notified users via email about a security breach involving multiple zero-"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Malaysia increased load connection charge for new datacenters by 10x "
         }
       ]
     }
@@ -1867,18 +1867,18 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1796551098.198095,
+    "ts": 1796686700.7993731,
     "resultado": {
-      "n": 42,
-      "score": -0.067,
-      "z": -0.147,
-      "p": 0.4361,
-      "confianca": 0.073,
+      "n": 36,
+      "score": -0.028,
+      "z": -0.059,
+      "p": 0.4719,
+      "confianca": 0.03,
       "top": [
         {
-          "fonte": "hn",
-          "score": -1.0,
-          "texto": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption "
+          "fonte": "news",
+          "score": -1.6,
+          "texto": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends - Yahoo Finance"
         },
         {
           "fonte": "hn",
@@ -1887,18 +1887,18 @@
         },
         {
           "fonte": "hn",
-          "score": -0.7,
-          "texto": "Bitcoin drops below $50k on fears AI will crack its encryption "
+          "score": 0.5,
+          "texto": "Steal My Bitcoin (Again) Not sure I can afford to keep up with every hype wave here, but a bit more confident this time around. Have fun!"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Bitcoin steadies above near-3-year low, but worries over AI risks persist "
         },
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "Trump Media faces $25 million margin call after Bitcoin drop, report says - Mashable"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ - Yahoo Finance"
+          "score": -0.4,
+          "texto": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’ - CNBC"
         }
       ]
     }
