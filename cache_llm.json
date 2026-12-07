@@ -267,23 +267,18 @@
     }
   },
   "benjamin|minister|netanyahu": {
-    "ts": 1796582331.649344,
+    "ts": 1796636590.4278445,
     "resultado": {
-      "n": 52,
-      "score": -0.056,
-      "z": -0.139,
-      "p": 0.4388,
-      "confianca": 0.07,
+      "n": 45,
+      "score": 0.018,
+      "z": 0.046,
+      "p": 0.5219,
+      "confianca": 0.023,
       "top": [
         {
-          "fonte": "hn",
-          "score": -1.0,
-          "texto": "Senior UK minister warns of risk of more cyber-attacks amid welfare hack fallout "
-        },
-        {
-          "fonte": "hn",
-          "score": -0.7,
-          "texto": "Dutch foreign minister urges U.S. to drop proposed restrictions on ASML in China "
+          "fonte": "news",
+          "score": 0.8,
+          "texto": "Benjamin Logan, Indian Lake boys basketball earn Friday night wins - Peak of Ohio"
         },
         {
           "fonte": "hn",
@@ -292,13 +287,18 @@
         },
         {
           "fonte": "news",
-          "score": -0.6,
-          "texto": "German Defense Minister Warns U.S. Against Embracing Putin’s Vision for Europe - WSJ"
+          "score": 0.6,
+          "texto": "Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says - WSJ"
         },
         {
           "fonte": "hn",
           "score": 0.0,
           "texto": "Netanyahu rival condemns 'Jewish terrorism' after settler attacks "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Time for a harsh truth: even with Netanyahu gone, the killing won't stop in Gaza "
         }
       ]
     }
@@ -2578,38 +2578,38 @@
     }
   },
   "bitcoin|move|satoshi": {
-    "ts": 1796582327.8932388,
+    "ts": 1796636585.0434077,
     "resultado": {
-      "n": 54,
-      "score": -0.08,
-      "z": -0.168,
-      "p": 0.4279,
-      "confianca": 0.084,
+      "n": 49,
+      "score": -0.049,
+      "z": -0.111,
+      "p": 0.45,
+      "confianca": 0.056,
       "top": [
-        {
-          "fonte": "hn",
-          "score": -1.0,
-          "texto": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption "
-        },
-        {
-          "fonte": "news",
-          "score": -1.0,
-          "texto": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week - CoinDesk"
-        },
-        {
-          "fonte": "news",
-          "score": -1.0,
-          "texto": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’ - Fast Company"
-        },
         {
           "fonte": "news",
           "score": -0.7,
-          "texto": "Trump Media faces $25 million margin call after Bitcoin drop, report says - Mashable"
+          "texto": "Smarter Web shares fall as Bitcoin sale clears Coinbase debt - Yahoo Finance UK"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "$20 Million Prediction Market Fight Erupts Over Satoshi Nakamoto Bitcoin Wallet Move; Analytics Platform Warns of ‘Misinformation’ - Yahoo Finance"
         },
         {
           "fonte": "news",
           "score": -0.6,
           "texto": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning - Reuters"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.5,
+          "texto": "Steal My Bitcoin (Again) Not sure I can afford to keep up with every hype wave here, but a bit more confident this time around. Have fun!"
         }
       ]
     }
