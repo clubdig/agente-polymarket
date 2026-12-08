@@ -2578,38 +2578,38 @@
     }
   },
   "bitcoin|move|satoshi": {
-    "ts": 1796636585.0434077,
+    "ts": 1796724219.064005,
     "resultado": {
-      "n": 49,
-      "score": -0.049,
-      "z": -0.111,
-      "p": 0.45,
-      "confianca": 0.056,
+      "n": 44,
+      "score": -0.03,
+      "z": -0.059,
+      "p": 0.4721,
+      "confianca": 0.03,
       "top": [
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "Smarter Web shares fall as Bitcoin sale clears Coinbase debt - Yahoo Finance UK"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "$20 Million Prediction Market Fight Erupts Over Satoshi Nakamoto Bitcoin Wallet Move; Analytics Platform Warns of ‘Misinformation’ - Yahoo Finance"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning - Reuters"
+          "score": -1.0,
+          "texto": "Strategy Stock (MSTR) Plunges over 9% as Michael Saylor Rejects Freeze on Satoshi’s 1.1 Million Bitcoin - TipRanks"
         },
         {
           "fonte": "hn",
-          "score": 0.5,
-          "texto": "Steal My Bitcoin (Again) Not sure I can afford to keep up with every hype wave here, but a bit more confident this time around. Have fun!"
+          "score": 0.9,
+          "texto": "Design for a Bitcoin Cryptography Upgrade "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Bitcoin steadies above near-3-year low, but worries over AI risks persist "
+        },
+        {
+          "fonte": "news",
+          "score": -0.4,
+          "texto": "Bitcoin steadies above near-3-year low, but worries over AI risks persist - Reuters"
+        },
+        {
+          "fonte": "news",
+          "score": -0.4,
+          "texto": "U.S. stocks move toward all-day trading, bringing new access and risks - Seeking Alpha"
         }
       ]
     }
@@ -2684,6 +2684,43 @@
           "fonte": "news",
           "score": 0.7,
           "texto": "Mack Wilson Sr.'s second INT against Joe Milton III seals Cardinals' Week 13 win over Eagles - NFL.com"
+        }
+      ]
+    }
+  },
+  "announces|blockade|december": {
+    "ts": 1796724221.8935165,
+    "resultado": {
+      "n": 37,
+      "score": 0.043,
+      "z": 0.11,
+      "p": 0.5496,
+      "confianca": 0.055,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": 0.9,
+          "texto": "Can you beat 10 minutes on the 5th of December? "
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Iranians turn on their leaders as war and blockade sink public mood to record lows, Gallup poll finds - Arab News"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "China announces new humanoid robot soldier as arms race with U.S. expands [video] "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Amazon FAR announces new base robotics model, FAR-1 "
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"announces\" - Google News"
         }
       ]
     }
