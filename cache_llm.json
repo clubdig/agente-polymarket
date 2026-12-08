@@ -1232,38 +1232,38 @@
     }
   },
   "december|increase|interest": {
-    "ts": 1796686699.297232,
+    "ts": 1796768035.0788746,
     "resultado": {
-      "n": 45,
-      "score": 0.031,
-      "z": 0.083,
-      "p": 0.5382,
-      "confianca": 0.041,
+      "n": 43,
+      "score": 0.009,
+      "z": 0.024,
+      "p": 0.5119,
+      "confianca": 0.012,
       "top": [
         {
           "fonte": "hn",
-          "score": 0.9,
-          "texto": "Can you beat 10 minutes on the 5th of December? "
+          "score": -0.7,
+          "texto": "Thalidomide lawsuit settled in Australia, NZ for $81M (2 December 2013) "
+        },
+        {
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Arrive AI to Present at the Emerging Growth Conference on December 10 - Detroit Free Press"
         },
         {
           "fonte": "news",
           "score": 0.5,
-          "texto": "Increase in minimum wage in Santa Fe County could force rural restaurants to operate in higher costs - KRQE"
+          "texto": "Zero-Interest Student Loan Programs Expand - Inside Higher Ed"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Exercise may increase muscle size primarily by reducing protein breakdown "
+          "texto": "Increased AI Usage in Dark Web Markets Appears to Be Eroding Buyer Confidence "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "OpenHands Cloud Security Incident (Dec 3, 2026) A new day, a new incident!<p>OpenHands notified users via email about a security breach involving multiple zero-"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Malaysia increased load connection charge for new datacenters by 10x "
+          "texto": "Europe's Decrease in Cold Deaths Larger Than Its Increase in Heat Deaths "
         }
       ]
     }
@@ -2578,38 +2578,38 @@
     }
   },
   "bitcoin|move|satoshi": {
-    "ts": 1796724219.064005,
+    "ts": 1796768039.8758092,
     "resultado": {
-      "n": 44,
-      "score": -0.03,
-      "z": -0.059,
-      "p": 0.4721,
-      "confianca": 0.03,
+      "n": 52,
+      "score": -0.029,
+      "z": -0.057,
+      "p": 0.4728,
+      "confianca": 0.029,
       "top": [
-        {
-          "fonte": "news",
-          "score": -1.0,
-          "texto": "Strategy Stock (MSTR) Plunges over 9% as Michael Saylor Rejects Freeze on Satoshi’s 1.1 Million Bitcoin - TipRanks"
-        },
         {
           "fonte": "hn",
           "score": 0.9,
           "texto": "Design for a Bitcoin Cryptography Upgrade "
         },
         {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids - Bloomberg.com"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "College basketball rankings: Illinois, Texas move up in AP Top 25; Louisville, Tennessee drop in latest poll - CBS Sports"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027? - Yahoo Finance"
+        },
+        {
           "fonte": "hn",
           "score": -0.4,
           "texto": "Bitcoin steadies above near-3-year low, but worries over AI risks persist "
-        },
-        {
-          "fonte": "news",
-          "score": -0.4,
-          "texto": "Bitcoin steadies above near-3-year low, but worries over AI risks persist - Reuters"
-        },
-        {
-          "fonte": "news",
-          "score": -0.4,
-          "texto": "U.S. stocks move toward all-day trading, bringing new access and risks - Seeking Alpha"
         }
       ]
     }
