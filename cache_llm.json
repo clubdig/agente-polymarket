@@ -267,18 +267,28 @@
     }
   },
   "benjamin|minister|netanyahu": {
-    "ts": 1796801443.7925751,
+    "ts": 1796857703.1987238,
     "resultado": {
       "n": 48,
-      "score": -0.046,
-      "z": -0.11,
-      "p": 0.4506,
-      "confianca": 0.055,
+      "score": -0.127,
+      "z": -0.274,
+      "p": 0.3926,
+      "confianca": 0.137,
       "top": [
         {
           "fonte": "news",
+          "score": -1.4,
+          "texto": "Iran war live: Tehran warns Eisenkot to avoid ‘failure’ of Trump, Netanyahu - Al Jazeera"
+        },
+        {
+          "fonte": "hn",
           "score": -1.0,
-          "texto": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister - The Guardian"
+          "texto": "Iceland climate minister: Collapse of vital Atlantic current existential threat "
+        },
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister | Oceans - The Guardian"
         },
         {
           "fonte": "hn",
@@ -286,19 +296,9 @@
           "texto": "UK ministers target VPNs in push to enforce upcoming under-16 social media ban "
         },
         {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "How India’s Powerful Home Minister Scored a Key Win for Modi - Bloomberg"
-        },
-        {
           "fonte": "hn",
-          "score": -0.6,
-          "texto": "Netanyahu Received an Explicit Warning Days Before Oct. 7 "
-        },
-        {
-          "fonte": "news",
-          "score": -0.5,
-          "texto": "Netanyahu-backed proposal cut from Pentagon policy bill - The Washington Post"
+          "score": -0.8,
+          "texto": "UK ministers target VPNs in push to enforce upcoming under-16 social media ban "
         }
       ]
     }
@@ -2721,6 +2721,43 @@
           "fonte": "news",
           "score": 0.0,
           "texto": "\"announces\" - Google News"
+        }
+      ]
+    }
+  },
+  "mamdani|person|zohran": {
+    "ts": 1796857700.166854,
+    "resultado": {
+      "n": 55,
+      "score": -0.085,
+      "z": -0.206,
+      "p": 0.4145,
+      "confianca": 0.103,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Police: Person very seriously injured after rollover crash in northwest OKC - KOCO"
+        },
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "One person taken to hospital after two-vehicle crash in Wilmington - WECT"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.5,
+          "texto": "New York's small business owners rejoice as Mamdani cuts red tape "
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "Mayor Mamdani Calls to Tax The Rich to Cut Our Costs - NYC.gov"
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "Washington Post. . New York Mayor Zohran Mamdani (D) said he will push for a significant tax hike on millionaires and corporations next year to fund free child "
         }
       ]
     }
