@@ -267,18 +267,28 @@
     }
   },
   "benjamin|minister|netanyahu": {
-    "ts": 1796636590.4278445,
+    "ts": 1796801443.7925751,
     "resultado": {
-      "n": 45,
-      "score": 0.018,
-      "z": 0.046,
-      "p": 0.5219,
-      "confianca": 0.023,
+      "n": 48,
+      "score": -0.046,
+      "z": -0.11,
+      "p": 0.4506,
+      "confianca": 0.055,
       "top": [
         {
           "fonte": "news",
-          "score": 0.8,
-          "texto": "Benjamin Logan, Indian Lake boys basketball earn Friday night wins - Peak of Ohio"
+          "score": -1.0,
+          "texto": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister - The Guardian"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.8,
+          "texto": "UK ministers target VPNs in push to enforce upcoming under-16 social media ban "
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "How India’s Powerful Home Minister Scored a Key Win for Modi - Bloomberg"
         },
         {
           "fonte": "hn",
@@ -287,18 +297,8 @@
         },
         {
           "fonte": "news",
-          "score": 0.6,
-          "texto": "Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says - WSJ"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Netanyahu rival condemns 'Jewish terrorism' after settler attacks "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Time for a harsh truth: even with Netanyahu gone, the killing won't stop in Gaza "
+          "score": -0.5,
+          "texto": "Netanyahu-backed proposal cut from Pentagon policy bill - The Washington Post"
         }
       ]
     }
@@ -2200,18 +2200,18 @@
     }
   },
   "democratic|nomination|presidential": {
-    "ts": 1796000946.260179,
+    "ts": 1796801453.0418112,
     "resultado": {
-      "n": 28,
-      "score": 0.129,
-      "z": 0.271,
-      "p": 0.6067,
-      "confianca": 0.136,
+      "n": 36,
+      "score": 0.064,
+      "z": 0.156,
+      "p": 0.5676,
+      "confianca": 0.078,
       "top": [
         {
-          "fonte": "news",
-          "score": 1.5,
-          "texto": "Sarawak state election: GPS wins record 29 seats uncontested on nomination day, as major Peninsular Malaysia parties sit out polls - CNA"
+          "fonte": "hn",
+          "score": 0.9,
+          "texto": "Schumer beats back challenge to keep US Senate Democratic leadership "
         },
         {
           "fonte": "hn",
@@ -2224,9 +2224,9 @@
           "texto": "Can AOC win the Democratic nomination? "
         },
         {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "Sally Field is gunning for her 10th Actor Award nomination for ‘Remarkably Bright Creatures’ — and would make history with a win - Gold Derby"
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential "
         },
         {
           "fonte": "news",
