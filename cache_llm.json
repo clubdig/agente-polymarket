@@ -1637,23 +1637,18 @@
     }
   },
   "announced|december|resignation": {
-    "ts": 1796465895.1197805,
+    "ts": 1796908932.2762456,
     "resultado": {
-      "n": 41,
-      "score": 0.005,
-      "z": 0.013,
-      "p": 0.5065,
-      "confianca": 0.007,
+      "n": 31,
+      "score": -0.023,
+      "z": -0.062,
+      "p": 0.4707,
+      "confianca": 0.031,
       "top": [
         {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "Shanghai Breaks Century-Old Temperature Record for December - Bloomberg.com"
-        },
-        {
           "fonte": "hn",
-          "score": -0.5,
-          "texto": "When your kids cut snowflakes this December, teach them prime factorization "
+          "score": -0.7,
+          "texto": "Thalidomide lawsuit settled in Australia, NZ for $81M (2 December 2013) "
         },
         {
           "fonte": "hn",
@@ -1669,6 +1664,11 @@
           "fonte": "hn",
           "score": 0.0,
           "texto": "Jensen Huang says he’s open to returning in first statement since resignation "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Jensen Huang's Resignation from Nvidia Worries the A.I. Startup World "
         }
       ]
     }
@@ -2758,6 +2758,43 @@
           "fonte": "news",
           "score": -0.5,
           "texto": "Washington Post. . New York Mayor Zohran Mamdani (D) said he will push for a significant tax hike on millionaires and corporations next year to fund free child "
+        }
+      ]
+    }
+  },
+  "interest|january|meeting": {
+    "ts": 1796908935.4938092,
+    "resultado": {
+      "n": 46,
+      "score": -0.087,
+      "z": -0.212,
+      "p": 0.4124,
+      "confianca": 0.106,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting - Fox News"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.5,
+          "texto": "The Fed is poised to hike interest rates despite pressure for a cut "
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.5,
+          "texto": "Anthropic delays next AI model pretraining until January "
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "EU delays budget talks until January after Spain says it can’t approve a deal - WRAL"
         }
       ]
     }
