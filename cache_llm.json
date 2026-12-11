@@ -2763,38 +2763,75 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1796908935.4938092,
+    "ts": 1796972336.027263,
     "resultado": {
-      "n": 46,
-      "score": -0.087,
-      "z": -0.212,
-      "p": 0.4124,
-      "confianca": 0.106,
+      "n": 39,
+      "score": 0.023,
+      "z": 0.052,
+      "p": 0.5248,
+      "confianca": 0.026,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": 0.9,
+          "texto": "Show HN: Simple materialization over sessions beats complicate memory for agents Hi HN, I&#x27;m George.<p>I like the article &quot;The bitter lesson for agent "
+        },
+        {
+          "fonte": "news",
+          "score": -0.9,
+          "texto": "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Super El Niño may reach modern-era record by January, NOAA says - The Weather Channel"
+        },
+        {
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Can’t Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt - WSJ"
+        },
+        {
+          "fonte": "news",
+          "score": 0.5,
+          "texto": "Analysis | Higher interest rates are here to stay, no matter what Trump thinks - The Washington Post"
+        }
+      ]
+    }
+  },
+  "election|lisnard|presidential": {
+    "ts": 1796972340.3168108,
+    "resultado": {
+      "n": 26,
+      "score": 0.038,
+      "z": 0.059,
+      "p": 0.5277,
+      "confianca": 0.029,
       "top": [
         {
           "fonte": "news",
-          "score": -1.0,
-          "texto": "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting - Fox News"
+          "score": 1.0,
+          "texto": "France’s Lisnard plays it safe in first major TV appearance since polling surge - POLITICO.eu"
         },
         {
           "fonte": "hn",
-          "score": -0.5,
-          "texto": "The Fed is poised to hike interest rates despite pressure for a cut "
+          "score": 0.7,
+          "texto": "US Democrats Win Enough Seats Nationwide to End Presidential Electoral College "
         },
         {
           "fonte": "news",
-          "score": -0.5,
-          "texto": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR"
-        },
-        {
-          "fonte": "hn",
-          "score": -0.5,
-          "texto": "Anthropic delays next AI model pretraining until January "
+          "score": 0.7,
+          "texto": "U.S. House Midterm Election 2026 Live Results: Democrats Win Majority - The New York Times"
         },
         {
           "fonte": "news",
-          "score": -0.5,
-          "texto": "EU delays budget talks until January after Spain says it can’t approve a deal - WRAL"
+          "score": -0.7,
+          "texto": "CT GOP reflects on election losses in postmortem assessment - CT Mirror"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Le Pen Rival Lisnard Surges in French Election, Aided By AI Bear - Bloomberg.com"
         }
       ]
     }
