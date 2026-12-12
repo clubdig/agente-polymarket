@@ -2909,5 +2909,79 @@
         }
       ]
     }
+  },
+  "airspace|closure|december": {
+    "ts": 1797089051.8312917,
+    "resultado": {
+      "n": 42,
+      "score": -0.079,
+      "z": -0.135,
+      "p": 0.4405,
+      "confianca": 0.068,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Bitcoin's December 2026 crash in numbers: which leverage survived "
+        },
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Drivers question lengthy I-15 closure after fatal crash near Woods Cross - KUTV"
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "G20 road closures in South Florida: What to know about traffic, detours and travel delays - CBS News"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Anthropic AI R&D Risk Update: December 2026 [pdf] "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Alignment risk update: December 2026 [pdf] "
+        }
+      ]
+    }
+  },
+  "furia|major|singapore": {
+    "ts": 1797089055.7951736,
+    "resultado": {
+      "n": 54,
+      "score": -0.035,
+      "z": -0.081,
+      "p": 0.4624,
+      "confianca": 0.041,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Singapore Shares Crash as AI Credit Worries, US Rate Jitters Spark Regional Rout - Yahoo Finance Singapore"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.9,
+          "texto": "U.S. Imposes Sanctions on Singaporean Firm at Center of Nvidia Scandal "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Why Didn’t the U.S. Government Assist Singapore’s Criminal Investigation into Alice Huang and Megaspeed? - Just Security"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Prediction for 1win vs FURIA at PGL Major Singapore 2026 - Skin.Club Community"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "FURIA's quarterfinal win over Team Spirit sees PGL Major Singapore cross 1.6M Peak Viewers - Esports Charts"
+        }
+      ]
+    }
   }
 }
