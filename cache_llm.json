@@ -2835,5 +2835,79 @@
         }
       ]
     }
+  },
+  "avengers|doomsday|grossing": {
+    "ts": 1797034987.3928645,
+    "resultado": {
+      "n": 48,
+      "score": 0.002,
+      "z": 0.006,
+      "p": 0.5027,
+      "confianca": 0.003,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": 0.8,
+          "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "‘Avengers: Doomsday’ Score Drops Online, Including 15-Minute ‘Doctor Doom’ Track and ‘End Credits’ Music - Variety"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Marvel family calls Patrick Stewart's Xavier 'the conscience' of new Avengers "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Marvel crams every superhero ever into Avengers: Doomsday final trailer "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Show HN: Interactive MCU Timeline Wanted an easier way to prepare for Avengers: Doomsday so I built an interactive timeline to track what I&#x27;ve seen and wha"
+        }
+      ]
+    }
+  },
+  "increase|interest|january": {
+    "ts": 1797034990.9631429,
+    "resultado": {
+      "n": 41,
+      "score": -0.056,
+      "z": -0.132,
+      "p": 0.4419,
+      "confianca": 0.066,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.9,
+          "texto": "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News"
+        },
+        {
+          "fonte": "news",
+          "score": 0.8,
+          "texto": "Why the bull market is likely to survive the Fed’s latest interest-rate hike - MarketWatch"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Chicago Mayor Brandon Johnson drops corporate head tax proposal, considers rideshare fee increase to balance budget - ABC7 Chicago"
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.5,
+          "texto": "Anthropic delays next AI model pretraining until January "
+        }
+      ]
+    }
   }
 }
