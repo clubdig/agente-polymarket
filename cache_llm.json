@@ -2985,19 +2985,14 @@
     }
   },
   "delcy|leader|venezuela": {
-    "ts": 1797142553.342702,
+    "ts": 1797201574.8636317,
     "resultado": {
-      "n": 46,
-      "score": 0.017,
-      "z": 0.035,
-      "p": 0.517,
-      "confianca": 0.018,
+      "n": 47,
+      "score": 0.019,
+      "z": 0.038,
+      "p": 0.5183,
+      "confianca": 0.019,
       "top": [
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Learning to walk and to fall: Venezuela earthquake amputees get back on their feet - EL PAÍS English"
-        },
         {
           "fonte": "news",
           "score": 0.7,
@@ -3014,9 +3009,51 @@
           "texto": "Poland lost $230M trying to buy Venezuelan oil with crypto "
         },
         {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Democrats probe KPMG over Venezuela oil revenue account - Politico"
+        },
+        {
           "fonte": "hn",
           "score": -0.4,
           "texto": "Anthropic raises catastrophic AI risk assessment, criticizes tech leaders "
+        }
+      ]
+    }
+  },
+  "fall|iranian|regime": {
+    "ts": 1797201578.2860918,
+    "resultado": {
+      "n": 36,
+      "score": -0.258,
+      "z": -0.46,
+      "p": 0.3424,
+      "confianca": 0.23,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -1.4,
+          "texto": "Observations after Sixers fall behind early against Magic, suffer 3rd straight loss - NBC Sports Philadelphia"
+        },
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Soviet Disunion - Why Did The Communist Regime Collapse In The Soviet Union? "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "The Fall Guy and the Six Million Dollar Man Star Lee Majors Dies Aged 87 "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "\"fall\" - Google News"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Titans fall to Lions, 31-24: Here's how fans reacted on social media - Yahoo Sports"
         }
       ]
     }
