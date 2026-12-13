@@ -2874,33 +2874,33 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1797034990.9631429,
+    "ts": 1797142550.347382,
     "resultado": {
-      "n": 41,
-      "score": -0.056,
-      "z": -0.132,
-      "p": 0.4419,
-      "confianca": 0.066,
+      "n": 42,
+      "score": 0.005,
+      "z": 0.011,
+      "p": 0.5054,
+      "confianca": 0.005,
       "top": [
         {
           "fonte": "news",
-          "score": -0.9,
-          "texto": "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News"
+          "score": -1.0,
+          "texto": "New DUI, crash accountability laws take effect in January across California - KMPH Fox 26"
         },
         {
-          "fonte": "news",
+          "fonte": "hn",
           "score": 0.8,
-          "texto": "Why the bull market is likely to survive the Fed’s latest interest-rate hike - MarketWatch"
+          "texto": "Nvidia Increased WH Ballroom Donation Fivefold Before China Chip Sales Approval "
         },
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "Chicago Mayor Brandon Johnson drops corporate head tax proposal, considers rideshare fee increase to balance budget - ABC7 Chicago"
+          "score": 0.7,
+          "texto": "Liverpool in January transfer window: Will Reds boost exposed squad? - BBC"
         },
         {
           "fonte": "news",
-          "score": -0.5,
-          "texto": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR"
+          "score": 0.6,
+          "texto": "Can’t Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt - WSJ"
         },
         {
           "fonte": "hn",
@@ -2980,6 +2980,43 @@
           "fonte": "news",
           "score": 0.7,
           "texto": "FURIA's quarterfinal win over Team Spirit sees PGL Major Singapore cross 1.6M Peak Viewers - Esports Charts"
+        }
+      ]
+    }
+  },
+  "delcy|leader|venezuela": {
+    "ts": 1797142553.342702,
+    "resultado": {
+      "n": 46,
+      "score": 0.017,
+      "z": 0.035,
+      "p": 0.517,
+      "confianca": 0.018,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Learning to walk and to fall: Venezuela earthquake amputees get back on their feet - EL PAÍS English"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "In a win for moderates, Alec Beck elected leader of Minnesota Republicans - Star Tribune"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.6,
+          "texto": "Poland lost $230M trying to buy Venezuelan oil with crypto "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.6,
+          "texto": "Poland lost $230M trying to buy Venezuelan oil with crypto "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Anthropic raises catastrophic AI risk assessment, criticizes tech leaders "
         }
       ]
     }
