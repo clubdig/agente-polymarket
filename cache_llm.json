@@ -2837,23 +2837,28 @@
     }
   },
   "avengers|doomsday|grossing": {
-    "ts": 1797034987.3928645,
+    "ts": 1797244260.5648305,
     "resultado": {
-      "n": 48,
-      "score": 0.002,
-      "z": 0.006,
-      "p": 0.5027,
-      "confianca": 0.003,
+      "n": 41,
+      "score": 0.068,
+      "z": 0.161,
+      "p": 0.5694,
+      "confianca": 0.081,
       "top": [
+        {
+          "fonte": "news",
+          "score": 1.0,
+          "texto": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres - CNBC"
+        },
+        {
+          "fonte": "news",
+          "score": 1.0,
+          "texto": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres - CNBC"
+        },
         {
           "fonte": "hn",
           "score": 0.8,
           "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday "
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "‘Avengers: Doomsday’ Score Drops Online, Including 15-Minute ‘Doctor Doom’ Track and ‘End Credits’ Music - Variety"
         },
         {
           "fonte": "hn",
@@ -2864,11 +2869,6 @@
           "fonte": "hn",
           "score": 0.0,
           "texto": "Marvel crams every superhero ever into Avengers: Doomsday final trailer "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Show HN: Interactive MCU Timeline Wanted an easier way to prepare for Avengers: Doomsday so I built an interactive timeline to track what I&#x27;ve seen and wha"
         }
       ]
     }
@@ -3054,6 +3054,43 @@
           "fonte": "news",
           "score": -0.7,
           "texto": "Titans fall to Lions, 31-24: Here's how fans reacted on social media - Yahoo Sports"
+        }
+      ]
+    }
+  },
+  "brand|grossing|spider": {
+    "ts": 1797244265.85561,
+    "resultado": {
+      "n": 31,
+      "score": -0.003,
+      "z": -0.006,
+      "p": 0.497,
+      "confianca": 0.003,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.1,
+          "texto": "The rise and fall of Uncle Nearest: inside the alleged fraud of the billion-dollar whiskey brand - The Guardian"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"grossing\" - Google News"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "Top 10 Highest Grossing Rock Tours of the Year - Billboard"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "Rank the top five highest-grossing Marvel Cinematic Universe films of all time (worldwide box office) - Front Office Sports"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "TD Garden Ranked #6 For Highest-Grossing Arenas Worldwide - TD Garden"
         }
       ]
     }
