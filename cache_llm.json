@@ -1637,38 +1637,38 @@
     }
   },
   "announced|december|resignation": {
-    "ts": 1796908932.2762456,
+    "ts": 1797461712.8724475,
     "resultado": {
-      "n": 31,
-      "score": -0.023,
-      "z": -0.062,
-      "p": 0.4707,
-      "confianca": 0.031,
+      "n": 27,
+      "score": -0.052,
+      "z": -0.122,
+      "p": 0.4457,
+      "confianca": 0.061,
       "top": [
         {
-          "fonte": "hn",
+          "fonte": "news",
           "score": -0.7,
-          "texto": "Thalidomide lawsuit settled in Australia, NZ for $81M (2 December 2013) "
+          "texto": "Shake-up in Centre Island: Flap over permit sparks a resignation and investigation by mayor - Newsday"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December - CNBC"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Haiku OS Bans AI, Prompting Board Member Resignation [video] "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Ferrari announces the resignation of Frédéric Vasseur "
         },
         {
           "fonte": "hn",
           "score": 0.0,
           "texto": "Jensen Huang's 'Lying' Alarmed Nvidia Board Ahead of His Resignation "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Nvidia closes lower ahead of earnings as company reels from Huang resignation "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Jensen Huang says he’s open to returning in first statement since resignation "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Jensen Huang's Resignation from Nvidia Worries the A.I. Startup World "
         }
       ]
     }
@@ -2837,13 +2837,13 @@
     }
   },
   "avengers|doomsday|grossing": {
-    "ts": 1797394179.6803834,
+    "ts": 1797461709.1078584,
     "resultado": {
-      "n": 40,
-      "score": 0.09,
-      "z": 0.214,
-      "p": 0.5881,
-      "confianca": 0.107,
+      "n": 45,
+      "score": 0.009,
+      "z": 0.019,
+      "p": 0.5091,
+      "confianca": 0.009,
       "top": [
         {
           "fonte": "hn",
@@ -2853,22 +2853,22 @@
         {
           "fonte": "news",
           "score": 0.7,
-          "texto": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch - Variety"
+          "texto": "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend - Boxoffice Pro"
         },
         {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record - Forbes"
+          "score": -0.6,
+          "texto": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns - Deadline"
         },
         {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "'Doomsday', 'Dune 3' Drive AMC to Record $100M+ Presales - Deadline"
+          "score": -0.5,
+          "texto": "Will ‘Avengers: Doomsday’ Reviews Delay ‘Avengers: Secret Wars’? - Forbes"
         },
         {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch - Variety"
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Marvel family calls Patrick Stewart's Xavier 'the conscience' of new Avengers "
         }
       ]
     }
