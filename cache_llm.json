@@ -2763,38 +2763,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1796972336.027263,
+    "ts": 1797394176.661896,
     "resultado": {
-      "n": 39,
-      "score": 0.023,
-      "z": 0.052,
-      "p": 0.5248,
-      "confianca": 0.026,
+      "n": 37,
+      "score": -0.057,
+      "z": -0.089,
+      "p": 0.4589,
+      "confianca": 0.045,
       "top": [
         {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January - The Guardian"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Trump to sit for deposition in BBC defamation lawsuit starting January 19 - Al Jazeera"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "WATCH: Botetourt leaders talk Google deal, lawsuit appeal in board meeting - WDBJ7"
+        },
+        {
           "fonte": "hn",
-          "score": 0.9,
-          "texto": "Show HN: Simple materialization over sessions beats complicate memory for agents Hi HN, I&#x27;m George.<p>I like the article &quot;The bitter lesson for agent "
+          "score": 0.0,
+          "texto": "Show HN: I guess what you're thinking Some time ago I got interested in recommendations, I made this little game that tries to guess which item you are thinking"
         },
         {
           "fonte": "news",
-          "score": -0.9,
-          "texto": "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News"
-        },
-        {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "Super El Niño may reach modern-era record by January, NOAA says - The Weather Channel"
-        },
-        {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "Can’t Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt - WSJ"
-        },
-        {
-          "fonte": "news",
-          "score": 0.5,
-          "texto": "Analysis | Higher interest rates are here to stay, no matter what Trump thinks - The Washington Post"
+          "score": 0.0,
+          "texto": "\"interest\" - Google News"
         }
       ]
     }
@@ -2837,13 +2837,13 @@
     }
   },
   "avengers|doomsday|grossing": {
-    "ts": 1797322812.6849988,
+    "ts": 1797394179.6803834,
     "resultado": {
-      "n": 44,
-      "score": 0.018,
-      "z": 0.05,
-      "p": 0.524,
-      "confianca": 0.025,
+      "n": 40,
+      "score": 0.09,
+      "z": 0.214,
+      "p": 0.5881,
+      "confianca": 0.107,
       "top": [
         {
           "fonte": "hn",
@@ -2851,24 +2851,24 @@
           "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday "
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Marvel family calls Patrick Stewart's Xavier 'the conscience' of new Avengers "
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch - Variety"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Marvel crams every superhero ever into Avengers: Doomsday final trailer "
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record - Forbes"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Show HN: Interactive MCU Timeline Wanted an easier way to prepare for Avengers: Doomsday so I built an interactive timeline to track what I&#x27;ve seen and wha"
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "'Doomsday', 'Dune 3' Drive AMC to Record $100M+ Presales - Deadline"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "A free MCU watch tracker for Avengers: Doomsday "
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch - Variety"
         }
       ]
     }
