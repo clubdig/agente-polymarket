@@ -2800,38 +2800,38 @@
     }
   },
   "election|lisnard|presidential": {
-    "ts": 1796972340.3168108,
+    "ts": 1797436205.6802511,
     "resultado": {
       "n": 26,
-      "score": 0.038,
-      "z": 0.059,
-      "p": 0.5277,
-      "confianca": 0.029,
+      "score": 0.2,
+      "z": 0.297,
+      "p": 0.6144,
+      "confianca": 0.148,
       "top": [
         {
           "fonte": "news",
           "score": 1.0,
-          "texto": "France’s Lisnard plays it safe in first major TV appearance since polling surge - POLITICO.eu"
+          "texto": "Lisnard’s French election surge swamps his tiny campaign team - POLITICO.eu"
+        },
+        {
+          "fonte": "news",
+          "score": 1.0,
+          "texto": "David Lisnard’s surge is upending France’s presidential race - The Economist"
+        },
+        {
+          "fonte": "news",
+          "score": 1.0,
+          "texto": "From rally buzz to the ballot box: How far can David Lisnard go? - Euronews"
+        },
+        {
+          "fonte": "news",
+          "score": 0.8,
+          "texto": "Rick LaChapelle wins Lewiston mayoral run-off election - WGME"
         },
         {
           "fonte": "hn",
           "score": 0.7,
           "texto": "US Democrats Win Enough Seats Nationwide to End Presidential Electoral College "
-        },
-        {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "U.S. House Midterm Election 2026 Live Results: Democrats Win Majority - The New York Times"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "CT GOP reflects on election losses in postmortem assessment - CT Mirror"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Le Pen Rival Lisnard Surges in French Election, Aided By AI Bear - Bloomberg.com"
         }
       ]
     }
@@ -3059,18 +3059,23 @@
     }
   },
   "brand|grossing|spider": {
-    "ts": 1797244265.85561,
+    "ts": 1797436209.4450657,
     "resultado": {
-      "n": 31,
-      "score": -0.003,
-      "z": -0.006,
-      "p": 0.497,
-      "confianca": 0.003,
+      "n": 37,
+      "score": 0.03,
+      "z": 0.04,
+      "p": 0.5193,
+      "confianca": 0.02,
       "top": [
         {
           "fonte": "news",
-          "score": -0.1,
-          "texto": "The rise and fall of Uncle Nearest: inside the alleged fraud of the billion-dollar whiskey brand - The Guardian"
+          "score": 1.6,
+          "texto": "‘Avengers: Doomsday’ Poised To Beat ’Spider-Man: Brand New Day’ Opening Record - Forbes"
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "UK dumpster diver finds brand-new clothing 'cut to shreds' beneath piles of unused Christmas cards - Yahoo"
         },
         {
           "fonte": "news",
@@ -3080,17 +3085,12 @@
         {
           "fonte": "news",
           "score": 0.0,
-          "texto": "Top 10 Highest Grossing Rock Tours of the Year - Billboard"
+          "texto": "Top 10 Highest Grossing Comedy Tours of the Year - Billboard"
         },
         {
           "fonte": "news",
           "score": 0.0,
-          "texto": "Rank the top five highest-grossing Marvel Cinematic Universe films of all time (worldwide box office) - Front Office Sports"
-        },
-        {
-          "fonte": "news",
-          "score": 0.0,
-          "texto": "TD Garden Ranked #6 For Highest-Grossing Arenas Worldwide - TD Garden"
+          "texto": "‘Dunesday’ premier may lead to AMC’s ‘highest grossing moviegoing weekend of all time’ - FOX40"
         }
       ]
     }
