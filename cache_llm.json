@@ -1867,38 +1867,38 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1796686700.7993731,
+    "ts": 1797476621.558107,
     "resultado": {
-      "n": 36,
-      "score": -0.028,
-      "z": -0.059,
-      "p": 0.4719,
-      "confianca": 0.03,
+      "n": 13,
+      "score": -0.031,
+      "z": -0.08,
+      "p": 0.4631,
+      "confianca": 0.026,
       "top": [
         {
-          "fonte": "news",
-          "score": -1.6,
-          "texto": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends - Yahoo Finance"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.9,
-          "texto": "Can you beat 10 minutes on the 5th of December? "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.5,
-          "texto": "Steal My Bitcoin (Again) Not sure I can afford to keep up with every hype wave here, but a bit more confident this time around. Have fun!"
-        },
-        {
           "fonte": "hn",
           "score": -0.4,
-          "texto": "Bitcoin steadies above near-3-year low, but worries over AI risks persist "
+          "texto": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures "
         },
         {
-          "fonte": "news",
-          "score": -0.4,
-          "texto": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’ - CNBC"
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "I built a Bitcoin checkout for my printable study planner "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts Hi HN, I&#x27;m Roland, one of the Alby team members working on Goldfish.<p>The p"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Caribbean leader alleges 'hysteria' over Bitcoin investor's libertarian enclave "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Is Bitcoin Going to Zero? "
         }
       ]
     }
@@ -2763,38 +2763,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1797394176.661896,
+    "ts": 1797476648.7576325,
     "resultado": {
-      "n": 37,
-      "score": -0.057,
-      "z": -0.089,
-      "p": 0.4589,
-      "confianca": 0.045,
+      "n": 11,
+      "score": 0.0,
+      "z": 0.0,
+      "p": 0.5,
+      "confianca": 0.0,
       "top": [
         {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January - The Guardian"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Trump to sit for deposition in BBC defamation lawsuit starting January 19 - Al Jazeera"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "WATCH: Botetourt leaders talk Google deal, lawsuit appeal in board meeting - WDBJ7"
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Ask HN: Which image model is best for gore and bodily horror/disease? Hello Hackernews! I am interesting in creating a series of shorts that showcase a potentia"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Show HN: I guess what you're thinking Some time ago I got interested in recommendations, I made this little game that tries to guess which item you are thinking"
+          "texto": "Coming January 1: A Culinary Classic Enters the Public Domain "
         },
         {
-          "fonte": "news",
+          "fonte": "hn",
           "score": 0.0,
-          "texto": "\"interest\" - Google News"
+          "texto": "In January, 5 PHP advisories went two weeks without a CVE. In November, 844 "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Killed by OpenAI: Prism Contrary to our previous communication, due to unforeseen circumstances, we’ve shut down Prism ahead of January 1, 2027. You can no long"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "NATS public patches only landing on current release from January "
         }
       ]
     }
