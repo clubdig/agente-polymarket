@@ -2763,38 +2763,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1797476648.7576325,
+    "ts": 1797527190.9077616,
     "resultado": {
-      "n": 11,
-      "score": 0.0,
-      "z": 0.0,
-      "p": 0.5,
-      "confianca": 0.0,
+      "n": 37,
+      "score": 0.032,
+      "z": 0.057,
+      "p": 0.5268,
+      "confianca": 0.028,
       "top": [
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Ask HN: Which image model is best for gore and bodily horror/disease? Hello Hackernews! I am interesting in creating a series of shorts that showcase a potentia"
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Interest rates held at 4% in knife-edge vote but February rise possible - BBC"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Coming January 1: A Culinary Classic Enters the Public Domain "
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened - The Guardian"
         },
         {
-          "fonte": "hn",
+          "fonte": "news",
           "score": 0.0,
-          "texto": "In January, 5 PHP advisories went two weeks without a CVE. In November, 844 "
+          "texto": "\"interest\" - Google News"
         },
         {
-          "fonte": "hn",
+          "fonte": "news",
           "score": 0.0,
-          "texto": "Killed by OpenAI: Prism Contrary to our previous communication, due to unforeseen circumstances, we’ve shut down Prism ahead of January 1, 2027. You can no long"
+          "texto": "In surprise decision, Bank of England opts to keep interest rates on hold - ABC News - Breaking News, Latest News and Videos"
         },
         {
-          "fonte": "hn",
+          "fonte": "news",
           "score": 0.0,
-          "texto": "NATS public patches only landing on current release from January "
+          "texto": "The U.S. and Europe might face different interest rate paths in 2027 - Axios"
         }
       ]
     }
@@ -2874,38 +2874,38 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1797322806.877014,
+    "ts": 1797527185.9840302,
     "resultado": {
-      "n": 43,
-      "score": 0.021,
-      "z": 0.054,
-      "p": 0.5257,
-      "confianca": 0.027,
+      "n": 46,
+      "score": 0.041,
+      "z": 0.095,
+      "p": 0.5434,
+      "confianca": 0.048,
       "top": [
         {
           "fonte": "hn",
-          "score": 0.8,
-          "texto": "Nvidia Increased WH Ballroom Donation Fivefold Before China Chip Sales Approval "
+          "score": 0.6,
+          "texto": "Do you notice any change in the quality of software around you? With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.6,
+          "texto": "Semiconductor Firms Issue New Price-Increase Notices as Costs Rise "
         },
         {
           "fonte": "news",
           "score": 0.6,
-          "texto": "Fed's Musalem tells CNBC that interest rates need to rise - Reuters"
+          "texto": "Interest rates held at 4% in knife-edge vote but February rise possible - BBC"
         },
         {
-          "fonte": "hn",
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened - The Guardian"
+        },
+        {
+          "fonte": "news",
           "score": -0.5,
-          "texto": "Anthropic delays next AI model pretraining until January "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "U.S. electricity rates have increased 43% since 2020, here is why "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Ask HN: Alternatives to cost-surging DreamHost I am on DreamHost&#x27;s &quot;My Happy Hosting 2 Year Plan&quot;. For my Jan. 2027 renewal, it is $359.76, an ey"
+          "texto": "Dakota County approves 18.5% property tax increase and cuts to county services - kare11.com"
         }
       ]
     }
