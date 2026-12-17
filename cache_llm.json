@@ -1867,38 +1867,38 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1797476621.558107,
+    "ts": 1797544262.287507,
     "resultado": {
-      "n": 13,
-      "score": -0.031,
-      "z": -0.08,
-      "p": 0.4631,
-      "confianca": 0.026,
+      "n": 36,
+      "score": -0.064,
+      "z": -0.104,
+      "p": 0.4528,
+      "confianca": 0.052,
       "top": [
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets - Reuters"
+        },
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post"
+        },
+        {
+          "fonte": "news",
+          "score": 0.5,
+          "texto": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Alignment Risk Update: December 2026 [pdf] "
+        },
         {
           "fonte": "hn",
           "score": -0.4,
           "texto": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "I built a Bitcoin checkout for my printable study planner "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts Hi HN, I&#x27;m Roland, one of the Alby team members working on Goldfish.<p>The p"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Caribbean leader alleges 'hysteria' over Bitcoin investor's libertarian enclave "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Is Bitcoin Going to Zero? "
         }
       ]
     }
