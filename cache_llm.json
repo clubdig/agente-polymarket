@@ -2874,18 +2874,23 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1797580206.157888,
+    "ts": 1797636229.3956292,
     "resultado": {
-      "n": 43,
-      "score": -0.007,
-      "z": -0.013,
-      "p": 0.4935,
-      "confianca": 0.007,
+      "n": 48,
+      "score": 0.081,
+      "z": 0.192,
+      "p": 0.5805,
+      "confianca": 0.096,
       "top": [
         {
           "fonte": "news",
-          "score": -1.6,
-          "texto": "India's Supreme Court sets January 28 for next hearing on Air India crash probe - Reuters"
+          "score": 0.9,
+          "texto": "Oft-flooded road of Portland suburb set to get a safety upgrade in January 2027 - KATU"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.8,
+          "texto": "Nvidia Increased WH Ballroom Donation Fivefold Before China Chip Sales Approval "
         },
         {
           "fonte": "hn",
@@ -2899,13 +2904,8 @@
         },
         {
           "fonte": "news",
-          "score": 0.6,
-          "texto": "Interest rates held at 4% in knife-edge vote but February rise possible - BBC"
-        },
-        {
-          "fonte": "news",
-          "score": -0.5,
-          "texto": "Dakota County approves 18.5% property tax increase and cuts to county services - kare11.com"
+          "score": 0.5,
+          "texto": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates - CNBC"
         }
       ]
     }
@@ -3170,19 +3170,14 @@
     }
   },
   "cuba|invade|u.s.": {
-    "ts": 1797580210.7073054,
+    "ts": 1797636233.2048576,
     "resultado": {
-      "n": 44,
-      "score": 0.025,
-      "z": 0.059,
-      "p": 0.528,
-      "confianca": 0.03,
+      "n": 47,
+      "score": 0.013,
+      "z": 0.033,
+      "p": 0.516,
+      "confianca": 0.017,
       "top": [
-        {
-          "fonte": "news",
-          "score": 1.0,
-          "texto": "Cuban Officials Warn of Potential U.S. Invasion as Pentagon Plans Guantánamo Bay Troop Surge - Democracy Now!"
-        },
         {
           "fonte": "hn",
           "score": -0.7,
@@ -3199,9 +3194,14 @@
           "texto": "U.S. population growth slows sharply as 17 states, Washington, D.C. see declines "
         },
         {
-          "fonte": "news",
-          "score": -0.5,
-          "texto": "Colombia cuts diplomatic ties with Cuba and Nicaragua - DW.com"
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Play /Bin/Sh Invaders "
         }
       ]
     }
