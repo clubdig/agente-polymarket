@@ -1785,28 +1785,23 @@
     }
   },
   "ceasefire|december|ukraine": {
-    "ts": 1794498691.4125066,
+    "ts": 1797622304.5276928,
     "resultado": {
-      "n": 50,
-      "score": -0.006,
-      "z": -0.016,
-      "p": 0.4921,
-      "confianca": 0.008,
+      "n": 48,
+      "score": -0.008,
+      "z": -0.025,
+      "p": 0.4876,
+      "confianca": 0.013,
       "top": [
         {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "Russia Exploits Five-Day Ceasefire to Reverse Months of Ukrainian Gains in Kherson - UNITED24 Media"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Ukraine warns of fresh Starshield disruptions as U.S. envoys arrive in Moscow for talks with Putin - CNBC"
-        },
-        {
-          "fonte": "news",
+          "fonte": "hn",
           "score": -0.4,
-          "texto": "ECB set for last rate hike in December but inflation risks keep door open for one more: Reuters poll - Reuters"
+          "texto": "Alignment Risk Update: December 2026 [pdf] "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "General Winter and Temptations of Ceasefire "
         },
         {
           "fonte": "hn",
@@ -1817,6 +1812,11 @@
           "fonte": "hn",
           "score": 0.0,
           "texto": "Trump rejects Iran's conditional ceasefire proposal "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "More than 900 killed in Gaza this year despite ceasefire "
         }
       ]
     }
