@@ -2874,18 +2874,23 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1797527185.9840302,
+    "ts": 1797580206.157888,
     "resultado": {
-      "n": 46,
-      "score": 0.041,
-      "z": 0.095,
-      "p": 0.5434,
-      "confianca": 0.048,
+      "n": 43,
+      "score": -0.007,
+      "z": -0.013,
+      "p": 0.4935,
+      "confianca": 0.007,
       "top": [
+        {
+          "fonte": "news",
+          "score": -1.6,
+          "texto": "India's Supreme Court sets January 28 for next hearing on Air India crash probe - Reuters"
+        },
         {
           "fonte": "hn",
           "score": 0.6,
-          "texto": "Do you notice any change in the quality of software around you? With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the "
+          "texto": "Ask HN: Do you notice any change in the quality of software around you? With such growth of AI tooling which, according to Jevons paradox advocates, shall incre"
         },
         {
           "fonte": "hn",
@@ -2896,11 +2901,6 @@
           "fonte": "news",
           "score": 0.6,
           "texto": "Interest rates held at 4% in knife-edge vote but February rise possible - BBC"
-        },
-        {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened - The Guardian"
         },
         {
           "fonte": "news",
@@ -3165,6 +3165,43 @@
           "fonte": "news",
           "score": 0.7,
           "texto": "U.S. Senate Election 2026 Live Results: Democrats Win Majority - NBC News"
+        }
+      ]
+    }
+  },
+  "cuba|invade|u.s.": {
+    "ts": 1797580210.7073054,
+    "resultado": {
+      "n": 44,
+      "score": 0.025,
+      "z": 0.059,
+      "p": 0.528,
+      "confianca": 0.03,
+      "top": [
+        {
+          "fonte": "news",
+          "score": 1.0,
+          "texto": "Cuban Officials Warn of Potential U.S. Invasion as Pentagon Plans Guantánamo Bay Troop Surge - Democracy Now!"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "'China Shock' in 2000s led to mass layoffs. Can the U.S. better prepare for AI? "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.7,
+          "texto": "Government-Run Healthcare Gains Majority Support in U.S. "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.6,
+          "texto": "U.S. population growth slows sharply as 17 states, Washington, D.C. see declines "
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "Colombia cuts diplomatic ties with Cuba and Nicaragua - DW.com"
         }
       ]
     }
