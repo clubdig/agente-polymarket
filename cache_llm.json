@@ -2200,18 +2200,23 @@
     }
   },
   "democratic|nomination|presidential": {
-    "ts": 1796801453.0418112,
+    "ts": 1797605081.770219,
     "resultado": {
-      "n": 36,
-      "score": 0.064,
-      "z": 0.156,
-      "p": 0.5676,
-      "confianca": 0.078,
+      "n": 34,
+      "score": 0.029,
+      "z": 0.052,
+      "p": 0.5246,
+      "confianca": 0.026,
       "top": [
         {
           "fonte": "hn",
           "score": 0.9,
           "texto": "Schumer beats back challenge to keep US Senate Democratic leadership "
+        },
+        {
+          "fonte": "news",
+          "score": -0.8,
+          "texto": "Republican senator on LaNeve nomination fail: ‘Congress is tired of the Pete Hegseth Show’ - Military Times"
         },
         {
           "fonte": "hn",
@@ -2224,14 +2229,9 @@
           "texto": "Can AOC win the Democratic nomination? "
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential "
-        },
-        {
           "fonte": "news",
-          "score": 0.0,
-          "texto": "\"presidential\" - Google News"
+          "score": -0.5,
+          "texto": "Parties defy NEC, insist on nomination fee cut - Radio Tamazuj"
         }
       ]
     }
@@ -2763,38 +2763,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1797527190.9077616,
+    "ts": 1797605086.2215183,
     "resultado": {
-      "n": 37,
-      "score": 0.032,
-      "z": 0.057,
-      "p": 0.5268,
-      "confianca": 0.028,
+      "n": 44,
+      "score": 0.011,
+      "z": 0.026,
+      "p": 0.5128,
+      "confianca": 0.013,
       "top": [
         {
           "fonte": "news",
-          "score": 0.6,
-          "texto": "Interest rates held at 4% in knife-edge vote but February rise possible - BBC"
+          "score": 0.5,
+          "texto": "Fed’s Williams Says Interest Rates Likely Have to Move Higher - Bloomberg.com"
         },
         {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened - The Guardian"
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Stumbling into an Interesting Problem "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Show HN: Printable xkcd 3338 (Internet Friends) poster I wanted to print xkcd 3338 to hang in my office, but it&#x27;s way too tall, so I made this horizontal A"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Ask HN: Does AI unblock research on EM-field interaction with Proteins? I asked LLMs about it but would prefer POVs of humans on this broad, interdisciplinary t"
         },
         {
           "fonte": "news",
           "score": 0.0,
           "texto": "\"interest\" - Google News"
-        },
-        {
-          "fonte": "news",
-          "score": 0.0,
-          "texto": "In surprise decision, Bank of England opts to keep interest rates on hold - ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "fonte": "news",
-          "score": 0.0,
-          "texto": "The U.S. and Europe might face different interest rate paths in 2027 - Axios"
         }
       ]
     }
