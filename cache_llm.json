@@ -3207,18 +3207,23 @@
     }
   },
   "announce|december|mobilization": {
-    "ts": 1797653388.5916092,
+    "ts": 1797708841.80151,
     "resultado": {
       "n": 48,
-      "score": 0.021,
-      "z": 0.048,
-      "p": 0.5228,
-      "confianca": 0.024,
+      "score": 0.006,
+      "z": 0.014,
+      "p": 0.5068,
+      "confianca": 0.007,
       "top": [
         {
           "fonte": "hn",
           "score": 0.7,
           "texto": "Freedom's Forge: How WWII's Industrial Mobilization Model Can Win the AI Race "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Russia's 'hidden' draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says - The Kyiv Independent"
         },
         {
           "fonte": "news",
@@ -3234,11 +3239,6 @@
           "fonte": "hn",
           "score": 0.0,
           "texto": "Neuroendocrine control of calcium mobilization in the fruit fly "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "First Evidence of Microplastic Mobilization in a Human Subject "
         }
       ]
     }
