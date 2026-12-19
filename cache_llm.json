@@ -2874,13 +2874,13 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1797636229.3956292,
+    "ts": 1797694936.8264384,
     "resultado": {
-      "n": 48,
-      "score": 0.081,
-      "z": 0.192,
-      "p": 0.5805,
-      "confianca": 0.096,
+      "n": 47,
+      "score": 0.021,
+      "z": 0.049,
+      "p": 0.5233,
+      "confianca": 0.024,
       "top": [
         {
           "fonte": "news",
@@ -2888,9 +2888,9 @@
           "texto": "Oft-flooded road of Portland suburb set to get a safety upgrade in January 2027 - KATU"
         },
         {
-          "fonte": "hn",
-          "score": 0.8,
-          "texto": "Nvidia Increased WH Ballroom Donation Fivefold Before China Chip Sales Approval "
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Black bear cubs are born in late January inside winter dens, and they weigh less than a pound at birth - Earth.com"
         },
         {
           "fonte": "hn",
