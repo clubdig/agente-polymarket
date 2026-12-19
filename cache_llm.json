@@ -1785,14 +1785,19 @@
     }
   },
   "ceasefire|december|ukraine": {
-    "ts": 1797622304.5276928,
+    "ts": 1797676160.6114907,
     "resultado": {
-      "n": 48,
-      "score": -0.008,
-      "z": -0.025,
-      "p": 0.4876,
-      "confianca": 0.013,
+      "n": 47,
+      "score": 0.006,
+      "z": 0.018,
+      "p": 0.5087,
+      "confianca": 0.009,
       "top": [
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Putin’s Vast Overstatements About Russia’s Gains in Ukraine War - The New York Times"
+        },
         {
           "fonte": "hn",
           "score": -0.4,
@@ -1812,11 +1817,6 @@
           "fonte": "hn",
           "score": 0.0,
           "texto": "Trump rejects Iran's conditional ceasefire proposal "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "More than 900 killed in Gaza this year despite ceasefire "
         }
       ]
     }
