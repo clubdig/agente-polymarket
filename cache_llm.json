@@ -3207,13 +3207,13 @@
     }
   },
   "announce|december|mobilization": {
-    "ts": 1797708841.80151,
+    "ts": 1797752446.3442423,
     "resultado": {
-      "n": 48,
-      "score": 0.006,
-      "z": 0.014,
-      "p": 0.5068,
-      "confianca": 0.007,
+      "n": 45,
+      "score": 0.016,
+      "z": 0.035,
+      "p": 0.517,
+      "confianca": 0.018,
       "top": [
         {
           "fonte": "hn",
@@ -3232,13 +3232,50 @@
         },
         {
           "fonte": "hn",
-          "score": -0.4,
-          "texto": "Alignment Risk Update: December 2026 [pdf] "
+          "score": 0.0,
+          "texto": "Neuroendocrine control of calcium mobilization in the fruit fly "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Neuroendocrine control of calcium mobilization in the fruit fly "
+          "texto": "First Evidence of Microplastic Mobilization in a Human Subject "
+        }
+      ]
+    }
+  },
+  "administration|hegseth|leave": {
+    "ts": 1797752441.4834385,
+    "resultado": {
+      "n": 51,
+      "score": -0.073,
+      "z": -0.137,
+      "p": 0.4397,
+      "confianca": 0.069,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.8,
+          "texto": "Republican senator on LaNeve nomination fail: ‘Congress is tired of the Pete Hegseth show’ - Military Times"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "SF school principal put on leave amid 'student safety' investigation - SFGATE"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "NISD employee placed on leave in connection with Martin Elementary School investigation, district says - KSAT"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Hegseth warns prediction market bets warp military judgment, endanger troops "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.5,
+          "texto": "Social Security Administration cuts off some computer connections from states "
         }
       ]
     }
