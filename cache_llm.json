@@ -3207,13 +3207,13 @@
     }
   },
   "announce|december|mobilization": {
-    "ts": 1797752446.3442423,
+    "ts": 1797808076.9580572,
     "resultado": {
-      "n": 45,
+      "n": 44,
       "score": 0.016,
-      "z": 0.035,
-      "p": 0.517,
-      "confianca": 0.018,
+      "z": 0.025,
+      "p": 0.5124,
+      "confianca": 0.013,
       "top": [
         {
           "fonte": "hn",
@@ -3222,13 +3222,13 @@
         },
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "Russia's 'hidden' draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says - The Kyiv Independent"
+          "score": 0.7,
+          "texto": "Ukraine hopes to boost mobilization despite war fatigue - DW.com"
         },
         {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "Ukraine hopes to boost mobilization despite war fatigue - DW.com"
+          "score": -0.7,
+          "texto": "Russia's 'hidden' draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says - The Kyiv Independent"
         },
         {
           "fonte": "hn",
@@ -3244,18 +3244,18 @@
     }
   },
   "administration|hegseth|leave": {
-    "ts": 1797752441.4834385,
+    "ts": 1797808073.9860883,
     "resultado": {
-      "n": 51,
-      "score": -0.073,
-      "z": -0.137,
-      "p": 0.4397,
-      "confianca": 0.069,
+      "n": 50,
+      "score": -0.076,
+      "z": -0.148,
+      "p": 0.4356,
+      "confianca": 0.074,
       "top": [
         {
           "fonte": "news",
-          "score": -0.8,
-          "texto": "Republican senator on LaNeve nomination fail: ‘Congress is tired of the Pete Hegseth show’ - Military Times"
+          "score": -0.7,
+          "texto": "NISD employee placed on leave in connection with Martin Elementary School investigation, district says - KSAT"
         },
         {
           "fonte": "news",
@@ -3265,7 +3265,7 @@
         {
           "fonte": "news",
           "score": -0.7,
-          "texto": "NISD employee placed on leave in connection with Martin Elementary School investigation, district says - KSAT"
+          "texto": "District employee placed on leave amid Martin Elementary investigation - WOAI"
         },
         {
           "fonte": "hn",
@@ -3273,9 +3273,9 @@
           "texto": "Hegseth warns prediction market bets warp military judgment, endanger troops "
         },
         {
-          "fonte": "hn",
-          "score": -0.5,
-          "texto": "Social Security Administration cuts off some computer connections from states "
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Three fires in hours leave families displaced, CFD warns about holiday fire safety - WSYX"
         }
       ]
     }
