@@ -3279,5 +3279,79 @@
         }
       ]
     }
+  },
+  "avengers|domestic|doomsday": {
+    "ts": 1797775643.289632,
+    "resultado": {
+      "n": 52,
+      "score": 0.05,
+      "z": 0.108,
+      "p": 0.5488,
+      "confianca": 0.054,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Domestic violence call ends with pursuit, crash, and shots fired in Pierce County - KOMO"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.8,
+          "texto": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday "
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews - The New York Times"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews - The New York Times"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "AVENGERS: DOOMSDAY Stays on Pace for Historic Opening Weekend After Setting Domestic Preview Record - Boxoffice Pro"
+        }
+      ]
+    }
+  },
+  "bitcoin|december|reach": {
+    "ts": 1797775647.0564277,
+    "resultado": {
+      "n": 48,
+      "score": -0.037,
+      "z": -0.083,
+      "p": 0.4619,
+      "confianca": 0.041,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Will Bitcoin Crash in 2027? What the Data Says. - The Motley Fool"
+        },
+        {
+          "fonte": "news",
+          "score": 0.9,
+          "texto": "Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum - Bitcoin Magazine"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone' "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns - CoinDesk"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup - The Guardian"
+        }
+      ]
+    }
   }
 }
