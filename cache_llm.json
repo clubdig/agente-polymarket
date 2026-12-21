@@ -3207,13 +3207,13 @@
     }
   },
   "announce|december|mobilization": {
-    "ts": 1797808076.9580572,
+    "ts": 1797856812.3870912,
     "resultado": {
-      "n": 44,
-      "score": 0.016,
+      "n": 46,
+      "score": 0.015,
       "z": 0.025,
-      "p": 0.5124,
-      "confianca": 0.013,
+      "p": 0.512,
+      "confianca": 0.012,
       "top": [
         {
           "fonte": "hn",
@@ -3318,38 +3318,38 @@
     }
   },
   "bitcoin|december|reach": {
-    "ts": 1797775647.0564277,
+    "ts": 1797856818.2244425,
     "resultado": {
-      "n": 48,
-      "score": -0.037,
-      "z": -0.083,
-      "p": 0.4619,
-      "confianca": 0.041,
+      "n": 35,
+      "score": -0.086,
+      "z": -0.102,
+      "p": 0.4538,
+      "confianca": 0.051,
       "top": [
         {
           "fonte": "news",
+          "score": -1.6,
+          "texto": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic - Forbes"
+        },
+        {
+          "fonte": "news",
+          "score": 1.0,
+          "texto": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week - Yahoo Finance"
+        },
+        {
+          "fonte": "news",
           "score": -1.0,
-          "texto": "Will Bitcoin Crash in 2027? What the Data Says. - The Motley Fool"
+          "texto": "YouTuber-turned-boxer Jake Paul sells bitcoin at $82K amid crypto crash fears (BTC-USD) - Seeking Alpha"
         },
         {
           "fonte": "news",
           "score": 0.9,
-          "texto": "Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum - Bitcoin Magazine"
-        },
-        {
-          "fonte": "hn",
-          "score": -0.7,
-          "texto": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone' "
+          "texto": "Rival Bitcoin Quantum Upgrade Plans Converge, Split Over Bitcoin’s Current Signature Curve - Yahoo Tech"
         },
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns - CoinDesk"
-        },
-        {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup - The Guardian"
+          "score": 0.8,
+          "texto": "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic - The New York Times"
         }
       ]
     }
