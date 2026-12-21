@@ -2578,38 +2578,38 @@
     }
   },
   "bitcoin|move|satoshi": {
-    "ts": 1796768039.8758092,
+    "ts": 1797826843.5719988,
     "resultado": {
-      "n": 52,
-      "score": -0.029,
-      "z": -0.057,
-      "p": 0.4728,
-      "confianca": 0.029,
+      "n": 39,
+      "score": -0.062,
+      "z": -0.086,
+      "p": 0.4605,
+      "confianca": 0.043,
       "top": [
         {
-          "fonte": "hn",
-          "score": 0.9,
-          "texto": "Design for a Bitcoin Cryptography Upgrade "
+          "fonte": "news",
+          "score": -1.6,
+          "texto": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic - Forbes"
         },
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids - Bloomberg.com"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "College basketball rankings: Illinois, Texas move up in AP Top 25; Louisville, Tennessee drop in latest poll - CBS Sports"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027? - Yahoo Finance"
+          "score": -1.0,
+          "texto": "Will Bitcoin Crash in 2027? What the Data Says. - The Motley Fool"
         },
         {
           "fonte": "hn",
-          "score": -0.4,
-          "texto": "Bitcoin steadies above near-3-year low, but worries over AI risks persist "
+          "score": -0.7,
+          "texto": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone' "
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Rams move to 8-6 and eliminate Cowboys with 30-23 win - NBC Sports"
+        },
+        {
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "State of AL West: Best move, biggest need, who's on the rise and more - ESPN"
         }
       ]
     }
@@ -3350,6 +3350,43 @@
           "fonte": "news",
           "score": 0.7,
           "texto": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup - The Guardian"
+        }
+      ]
+    }
+  },
+  "default|runway": {
+    "ts": 1797826848.5897539,
+    "resultado": {
+      "n": 28,
+      "score": -0.025,
+      "z": -0.04,
+      "p": 0.4806,
+      "confianca": 0.02,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Fort Lauderdale airport runways flood as 6 inches of rain fall in 2 hours - AccuWeather"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Show HN: Scan Your Website to Declaude We have defaulted to Claude instead of open harnesses and models. This tool scans your website to see if you still out Cl"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Now you can change GNOME default terminal "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Show HN: Harness that makes multi-agent collaboration the default "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Gnome Settings Has an Option for Setting Default Terminal "
         }
       ]
     }
