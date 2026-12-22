@@ -2755,38 +2755,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1797937412.294567,
+    "ts": 1797982882.8135593,
     "resultado": {
-      "n": 43,
-      "score": -0.002,
-      "z": -0.004,
-      "p": 0.498,
-      "confianca": 0.002,
+      "n": 37,
+      "score": 0.041,
+      "z": 0.062,
+      "p": 0.5293,
+      "confianca": 0.031,
       "top": [
         {
-          "fonte": "hn",
-          "score": -0.8,
-          "texto": "UK under-16 social media ban: Ofcom has held just two meetings with VPN provider "
+          "fonte": "news",
+          "score": 0.8,
+          "texto": "Interest in Trump Gold Card fizzles with only three applicants fully approved as of August - NBC News"
         },
         {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "More traffic disruption around Manhattan bus terminal in January 2027 - Bergen Record"
+          "fonte": "hn",
+          "score": 0.6,
+          "texto": "Ask HN: Do you use AI to create personalized tools for your kid? It seems to be a reasonable use case with AI. While we have been very cautious about screen tim"
         },
         {
           "fonte": "news",
           "score": -0.6,
-          "texto": "Dems probe conflicts of interest on influential preventive services panel - STAT"
+          "texto": "Democrats probe conflicts of interest on influential preventive services panel - STAT"
         },
         {
           "fonte": "news",
           "score": 0.6,
-          "texto": "20 Best Stocks To Buy Now For January 2027 - Forbes"
+          "texto": "El Niño to peak in January and remain ‘very strong’ for months, says UN agency - The Guardian"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Ask HN: Are you interested in running a religion? I was honored to become the &quot;Patriarch&quot; of The Universal Church Triumphant of the Apathetic Agnostic"
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "19 Best Undervalued Stocks To Buy Now For January 2027 - Forbes"
         }
       ]
     }
@@ -3421,24 +3421,14 @@
     }
   },
   "acquihired|machines|thinking": {
-    "ts": 1797937400.4639215,
+    "ts": 1797982886.89924,
     "resultado": {
-      "n": 31,
-      "score": -0.035,
-      "z": -0.053,
-      "p": 0.475,
-      "confianca": 0.026,
+      "n": 24,
+      "score": -0.042,
+      "z": -0.066,
+      "p": 0.4689,
+      "confianca": 0.033,
       "top": [
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Dan Quinn not thinking about job security after Commanders' last minute loss to Falcons - Yahoo Sports"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.6,
-          "texto": "Show HN: Pel – A language for fast, provably correct software Hey folks,<p>i&#x27;ve been having a good time with modern formal verification tools and kept thin"
-        },
         {
           "fonte": "news",
           "score": -0.6,
@@ -3453,6 +3443,16 @@
           "fonte": "news",
           "score": 0.0,
           "texto": "\"acquihired\" - Google News"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "Will Thinking Machines Lab be acquired or acquihired before 2028? - CryptoRank"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Claude's thinking now proves your identity "
         }
       ]
     }
