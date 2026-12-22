@@ -2763,38 +2763,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1797605086.2215183,
+    "ts": 1797937412.294567,
     "resultado": {
-      "n": 44,
-      "score": 0.011,
-      "z": 0.026,
-      "p": 0.5128,
-      "confianca": 0.013,
+      "n": 43,
+      "score": -0.002,
+      "z": -0.004,
+      "p": 0.498,
+      "confianca": 0.002,
       "top": [
         {
-          "fonte": "news",
-          "score": 0.5,
-          "texto": "Fed’s Williams Says Interest Rates Likely Have to Move Higher - Bloomberg.com"
-        },
-        {
           "fonte": "hn",
-          "score": 0.0,
-          "texto": "Stumbling into an Interesting Problem "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Show HN: Printable xkcd 3338 (Internet Friends) poster I wanted to print xkcd 3338 to hang in my office, but it&#x27;s way too tall, so I made this horizontal A"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Ask HN: Does AI unblock research on EM-field interaction with Proteins? I asked LLMs about it but would prefer POVs of humans on this broad, interdisciplinary t"
+          "score": -0.8,
+          "texto": "UK under-16 social media ban: Ofcom has held just two meetings with VPN provider "
         },
         {
           "fonte": "news",
+          "score": 0.7,
+          "texto": "More traffic disruption around Manhattan bus terminal in January 2027 - Bergen Record"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Dems probe conflicts of interest on influential preventive services panel - STAT"
+        },
+        {
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "20 Best Stocks To Buy Now For January 2027 - Forbes"
+        },
+        {
+          "fonte": "hn",
           "score": 0.0,
-          "texto": "\"interest\" - Google News"
+          "texto": "Ask HN: Are you interested in running a religion? I was honored to become the &quot;Patriarch&quot; of The Universal Church Triumphant of the Apathetic Agnostic"
         }
       ]
     }
@@ -3424,6 +3424,43 @@
           "fonte": "news",
           "score": 0.0,
           "texto": "\"december\" - Google News"
+        }
+      ]
+    }
+  },
+  "acquihired|machines|thinking": {
+    "ts": 1797937400.4639215,
+    "resultado": {
+      "n": 31,
+      "score": -0.035,
+      "z": -0.053,
+      "p": 0.475,
+      "confianca": 0.026,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Dan Quinn not thinking about job security after Commanders' last minute loss to Falcons - Yahoo Sports"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.6,
+          "texto": "Show HN: Pel – A language for fast, provably correct software Hey folks,<p>i&#x27;ve been having a good time with modern formal verification tools and kept thin"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "AI can 'erode' thinking in work and schools, Anthropic warns - Politico"
+        },
+        {
+          "fonte": "news",
+          "score": -0.4,
+          "texto": "Anthropic admits AI can 'erode' thinking for students and workers — raising the risk of AI mistakes going unnoticed - TechRadar"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"acquihired\" - Google News"
         }
       ]
     }
