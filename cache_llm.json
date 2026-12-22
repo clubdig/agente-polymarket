@@ -1306,48 +1306,40 @@
     }
   },
   "ceasefire|continues|effective": {
-    "ts": 1794015710.9845724,
+    "ts": 1797965462.2164276,
     "resultado": {
-      "n": 46,
-      "score": 0.022,
-      "z": 0.0,
-      "p": 0.5,
-      "confianca": 0.25,
+      "n": 39,
+      "score": -0.036,
+      "z": -0.08,
+      "p": 0.4629,
+      "confianca": 0.04,
       "top": [
         {
-          "fonte": "hn",
-          "score": 0.8,
-          "texto": "Can Democrats effectively abolish Electoral College after midterm wins? "
-        },
-        {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "Dan Campbell: Jack Campbell continues to improve, we owe it to him to prepare to win Sunday - NBC Sports"
-        },
-        {
-          "fonte": "news",
-          "score": -0.5,
-          "texto": "Trump's week in review: Vows to use veto power, cut $4B aid to Israel and Melania brokers ceasefire - Christian Post"
+          "score": -1.4,
+          "texto": "Firearms Expert: Guns Are 98% Effective In Bear Attacks, Better Than Bear Spray - Cowboy State Daily"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Test and verification technique effectiveness with GPT-6 Astra "
+          "texto": "The unreasonable effectiveness of affine transformations "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips "
+          "texto": "The new movement- effective Optimism (e/O) "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "How to use evals to make GitHub Copilot more effective "
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"effective\" - Google News"
         }
-      ],
-      "llm": {
-        "p": 0.5,
-        "confianca": 0.25,
-        "forca": "fraca",
-        "motivo": "As noticias fornecidas sao irrelevantes para o tema do cessar-fogo entre Estados Unidos e Ira.",
-        "n": 25,
-        "modelo": "gemini-3.8-flash"
-      }
+      ]
     }
   },
   "invade|iran|u.s.": {
@@ -1904,28 +1896,23 @@
     }
   },
   "nomination|presidential|republican": {
-    "ts": 1794699869.8731422,
+    "ts": 1797965458.896315,
     "resultado": {
-      "n": 38,
-      "score": 0.039,
-      "z": 0.088,
-      "p": 0.5403,
-      "confianca": 0.044,
+      "n": 40,
+      "score": 0.002,
+      "z": 0.005,
+      "p": 0.5026,
+      "confianca": 0.003,
       "top": [
         {
-          "fonte": "hn",
-          "score": 0.8,
-          "texto": "Trump critic Lula wins reelection in Brazil, securing fourth presidential term "
-        },
-        {
-          "fonte": "hn",
-          "score": -0.8,
-          "texto": "Elon Musk's millions fail to deliver Texas for the Republicans in fierce midterm "
-        },
-        {
           "fonte": "news",
-          "score": 0.8,
-          "texto": "Democrat Jonathan Kreiss-Tomkins wins race for Alaska governor, replaces a Republican - NPR"
+          "score": 1.0,
+          "texto": "Businesses rally behind Sotto after VP nomination - Inquirer.net"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.9,
+          "texto": "Top Republican alleges larger Nvidia China scandal "
         },
         {
           "fonte": "hn",
@@ -1933,9 +1920,14 @@
           "texto": "US Democrats Win Enough Seats Nationwide to End Presidential Electoral College "
         },
         {
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "Musk backs away from MAGA after Republicans' midterm losses "
+        },
+        {
           "fonte": "news",
           "score": -0.7,
-          "texto": "Brooks and Marcus on how Republicans are responding to midterm losses - PBS"
+          "texto": "'We probably got what we deserved': Iowa Republican reflects on GOP election losses - KGAN"
         }
       ]
     }
