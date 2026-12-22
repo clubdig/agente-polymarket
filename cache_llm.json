@@ -3390,5 +3390,42 @@
         }
       ]
     }
+  },
+  "december|model|openai": {
+    "ts": 1797908603.5037127,
+    "resultado": {
+      "n": 51,
+      "score": -0.018,
+      "z": -0.034,
+      "p": 0.4838,
+      "confianca": 0.017,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals - AP News"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Anthropic AI R&D Risk Update: December 2026 [pdf] "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues) A very simple extension to solve edit&#x2F;write path, etc. problems with Gemma4 on Pi, un"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Claude's constitution – Our vision for Claude's character – December 2026 "
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"december\" - Google News"
+        }
+      ]
+    }
   }
 }
