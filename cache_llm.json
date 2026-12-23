@@ -2755,38 +2755,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1797982882.8135593,
+    "ts": 1798070308.486075,
     "resultado": {
-      "n": 37,
-      "score": 0.041,
-      "z": 0.062,
-      "p": 0.5293,
-      "confianca": 0.031,
+      "n": 38,
+      "score": -0.061,
+      "z": -0.128,
+      "p": 0.4431,
+      "confianca": 0.064,
       "top": [
         {
           "fonte": "news",
-          "score": 0.8,
-          "texto": "Interest in Trump Gold Card fizzles with only three applicants fully approved as of August - NBC News"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.6,
-          "texto": "Ask HN: Do you use AI to create personalized tools for your kid? It seems to be a reasonable use case with AI. While we have been very cautious about screen tim"
+          "score": -0.8,
+          "texto": "Democrats May Eliminate Interest On Student Loans And Ban Price Gouging, Says Top Senator - Forbes"
         },
         {
           "fonte": "news",
           "score": -0.6,
-          "texto": "Democrats probe conflicts of interest on influential preventive services panel - STAT"
+          "texto": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New York Times"
         },
         {
           "fonte": "news",
-          "score": 0.6,
-          "texto": "El Niño to peak in January and remain ‘very strong’ for months, says UN agency - The Guardian"
+          "score": -0.5,
+          "texto": "FAA to convene meeting to cut flights at San Diego airport, citing congestion - CNBC"
         },
         {
           "fonte": "news",
-          "score": 0.6,
-          "texto": "19 Best Undervalued Stocks To Buy Now For January 2027 - Forbes"
+          "score": -0.4,
+          "texto": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show - Reuters"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Top-10 Ml papers I found interesting in 2026 "
         }
       ]
     }
@@ -3458,13 +3458,13 @@
     }
   },
   "election|mcentee|presidential": {
-    "ts": 1798002065.485782,
+    "ts": 1798070312.2252722,
     "resultado": {
-      "n": 27,
-      "score": 0.0,
-      "z": 0.0,
-      "p": 0.5,
-      "confianca": 0.0,
+      "n": 28,
+      "score": 0.05,
+      "z": 0.091,
+      "p": 0.5416,
+      "confianca": 0.045,
       "top": [
         {
           "fonte": "hn",
@@ -3473,8 +3473,8 @@
         },
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "UCU releases Fall 2026 Presidential Laureates and Dean's List - Union Commonwealth University"
+          "score": 0.7,
+          "texto": "South Georgia Democrat appeals ruling overturning his election win - WSB-TV"
         },
         {
           "fonte": "hn",
@@ -3482,14 +3482,14 @@
           "texto": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential "
         },
         {
-          "fonte": "news",
+          "fonte": "hn",
           "score": 0.0,
-          "texto": "\"presidential\" - Google News"
+          "texto": "Influence campaign floods France with racist ads, before 2027 election "
         },
         {
-          "fonte": "news",
+          "fonte": "hn",
           "score": 0.0,
-          "texto": "Analysis | Sizing up the likely 2028 GOP presidential contenders - The Washington Post"
+          "texto": "Electricity Prices Based on Average Percentage Votes for Democrats in Elections "
         }
       ]
     }
