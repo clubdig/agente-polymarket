@@ -1306,13 +1306,13 @@
     }
   },
   "ceasefire|continues|effective": {
-    "ts": 1797965462.2164276,
+    "ts": 1798031620.6033762,
     "resultado": {
-      "n": 39,
-      "score": -0.036,
-      "z": -0.08,
-      "p": 0.4629,
-      "confianca": 0.04,
+      "n": 38,
+      "score": -0.053,
+      "z": -0.108,
+      "p": 0.4512,
+      "confianca": 0.054,
       "top": [
         {
           "fonte": "news",
@@ -1320,24 +1320,24 @@
           "texto": "Firearms Expert: Guns Are 98% Effective In Bear Attacks, Better Than Bear Spray - Cowboy State Daily"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "The unreasonable effectiveness of affine transformations "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "The new movement- effective Optimism (e/O) "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "How to use evals to make GitHub Copilot more effective "
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia - CNBC"
         },
         {
           "fonte": "news",
+          "score": 0.6,
+          "texto": "Serbia blast death toll rises to 20 as Russia continues to deny involvement - BBC"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Suspicious fire damages Hilliard Moose Lodge; reward offered as probe continues - WSYX"
+        },
+        {
+          "fonte": "hn",
           "score": 0.0,
-          "texto": "\"effective\" - Google News"
+          "texto": "When Are Parallel Subagents Effective for Coding? An Empirical Study "
         }
       ]
     }
@@ -1859,38 +1859,38 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1797544262.287507,
+    "ts": 1798031617.4660354,
     "resultado": {
-      "n": 36,
-      "score": -0.064,
-      "z": -0.104,
-      "p": 0.4528,
-      "confianca": 0.052,
+      "n": 35,
+      "score": 0.026,
+      "z": 0.055,
+      "p": 0.5259,
+      "confianca": 0.027,
       "top": [
         {
           "fonte": "news",
           "score": -1.0,
-          "texto": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets - Reuters"
+          "texto": "Bitcoin Outlook 2027: Will Prices Recover After the 2026 Crash? - Forbes"
         },
         {
           "fonte": "news",
-          "score": -1.0,
-          "texto": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post"
+          "score": 0.9,
+          "texto": "Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto - Yahoo Finance"
         },
         {
           "fonte": "news",
-          "score": 0.5,
-          "texto": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk"
+          "score": 0.9,
+          "texto": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade - Bitcoin Magazine"
         },
         {
           "fonte": "hn",
-          "score": -0.4,
-          "texto": "Alignment Risk Update: December 2026 [pdf] "
+          "score": -0.7,
+          "texto": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone' "
         },
         {
-          "fonte": "hn",
-          "score": -0.4,
-          "texto": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures "
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Bitcoin rises 6% to $47,580 - Reuters"
         }
       ]
     }
