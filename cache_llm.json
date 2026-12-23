@@ -3456,5 +3456,79 @@
         }
       ]
     }
+  },
+  "election|mcentee|presidential": {
+    "ts": 1798002065.485782,
+    "resultado": {
+      "n": 27,
+      "score": 0.0,
+      "z": 0.0,
+      "p": 0.5,
+      "confianca": 0.0,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": 0.7,
+          "texto": "US Democrats Win Enough Seats Nationwide to End Presidential Electoral College "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "UCU releases Fall 2026 Presidential Laureates and Dean's List - Union Commonwealth University"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential "
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"presidential\" - Google News"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "Analysis | Sizing up the likely 2028 GOP presidential contenders - The Washington Post"
+        }
+      ]
+    }
+  },
+  "december|launch|variational": {
+    "ts": 1798002093.2721276,
+    "resultado": {
+      "n": 41,
+      "score": -0.024,
+      "z": -0.062,
+      "p": 0.471,
+      "confianca": 0.031,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "Multivariate Information Bottleneck – A Framework for Variational Losses "
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "India’s Company Bond Rush Sets Stage for Record December Quarter - Bloomberg.com"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe - Al Jazeera"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Anthropic AI R&D Risk Update: December 2026 [pdf] "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "A general-purpose solver for variational inequalities and game equilibria "
+        }
+      ]
+    }
   }
 }
