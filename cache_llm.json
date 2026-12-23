@@ -2866,38 +2866,38 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1797694936.8264384,
+    "ts": 1798055265.3952882,
     "resultado": {
-      "n": 47,
-      "score": 0.021,
-      "z": 0.049,
-      "p": 0.5233,
-      "confianca": 0.024,
+      "n": 45,
+      "score": 0.004,
+      "z": 0.01,
+      "p": 0.505,
+      "confianca": 0.005,
       "top": [
         {
           "fonte": "news",
-          "score": 0.9,
-          "texto": "Oft-flooded road of Portland suburb set to get a safety upgrade in January 2027 - KATU"
+          "score": -0.9,
+          "texto": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show - Miami Herald"
         },
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "Black bear cubs are born in late January inside winter dens, and they weigh less than a pound at birth - Earth.com"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.6,
-          "texto": "Ask HN: Do you notice any change in the quality of software around you? With such growth of AI tooling which, according to Jevons paradox advocates, shall incre"
-        },
-        {
-          "fonte": "hn",
-          "score": 0.6,
-          "texto": "Semiconductor Firms Issue New Price-Increase Notices as Costs Rise "
+          "score": 0.8,
+          "texto": "Commissioner seeks to reopen APS rate case after increase approved - AZ Family"
         },
         {
           "fonte": "news",
-          "score": 0.5,
-          "texto": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates - CNBC"
+          "score": 0.8,
+          "texto": "Interest in Trump Gold Card fizzles with only three applicants fully approved as of August - NBC News"
+        },
+        {
+          "fonte": "news",
+          "score": -0.8,
+          "texto": "Democrats May Eliminate Interest On Student Loans And Ban Price Gouging, Says Top Senator - Forbes"
+        },
+        {
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "El Niño to peak in January and remain ‘very strong’ for months, says UN agency - The Guardian"
         }
       ]
     }
@@ -3495,13 +3495,13 @@
     }
   },
   "december|launch|variational": {
-    "ts": 1798002093.2721276,
+    "ts": 1798055262.0631387,
     "resultado": {
-      "n": 41,
-      "score": -0.024,
-      "z": -0.062,
-      "p": 0.471,
-      "confianca": 0.031,
+      "n": 49,
+      "score": -0.027,
+      "z": -0.073,
+      "p": 0.4661,
+      "confianca": 0.036,
       "top": [
         {
           "fonte": "hn",
@@ -3510,23 +3510,23 @@
         },
         {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "India’s Company Bond Rush Sets Stage for Record December Quarter - Bloomberg.com"
-        },
-        {
-          "fonte": "news",
           "score": -0.6,
           "texto": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe - Al Jazeera"
         },
         {
           "fonte": "hn",
-          "score": -0.4,
-          "texto": "Anthropic AI R&D Risk Update: December 2026 [pdf] "
+          "score": 0.0,
+          "texto": "A general-purpose solver for variational inequalities and game equilibria "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "A general-purpose solver for variational inequalities and game equilibria "
+          "texto": "Parallel Language Models via Variational Decoding [pdf] "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Parallel Language Models via Variational Decoding "
         }
       ]
     }
