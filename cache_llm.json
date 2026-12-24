@@ -1859,38 +1859,38 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1798091475.5085816,
+    "ts": 1798141727.0832176,
     "resultado": {
-      "n": 25,
-      "score": 0.016,
-      "z": 0.037,
-      "p": 0.5176,
-      "confianca": 0.018,
+      "n": 33,
+      "score": 0.021,
+      "z": 0.026,
+      "p": 0.5127,
+      "confianca": 0.013,
       "top": [
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage "
+        },
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage "
+        },
+        {
+          "fonte": "news",
+          "score": 1.0,
+          "texto": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report - Bitcoin Magazine"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.9,
+          "texto": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade "
+        },
         {
           "fonte": "hn",
           "score": 0.9,
           "texto": "Notes on a design for a Bitcoin cryptography upgrade "
-        },
-        {
-          "fonte": "hn",
-          "score": -0.7,
-          "texto": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone' "
-        },
-        {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy? - Barron's"
-        },
-        {
-          "fonte": "hn",
-          "score": -0.4,
-          "texto": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Security testing tripped Azure during mid-December Microsoft outages "
         }
       ]
     }
@@ -3532,18 +3532,23 @@
     }
   },
   "cuba|december|strike": {
-    "ts": 1798091478.714461,
+    "ts": 1798141729.9692478,
     "resultado": {
-      "n": 41,
-      "score": 0.0,
-      "z": 0.0,
-      "p": 0.5,
-      "confianca": 0.0,
+      "n": 42,
+      "score": -0.036,
+      "z": -0.062,
+      "p": 0.4708,
+      "confianca": 0.031,
       "top": [
         {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage "
+        },
+        {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "The Stock Market Did Something This Fall That Only 8 Other Years Out of 76 Can Match. History Says How December Usually Ends. - The Motley Fool"
+          "score": -0.8,
+          "texto": "Israeli strikes kill three in Gaza as children’s hospital generator fails - Al Jazeera"
         },
         {
           "fonte": "news",
@@ -3551,19 +3556,14 @@
           "texto": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial - The Guardian"
         },
         {
+          "fonte": "news",
+          "score": -0.4,
+          "texto": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks | The 10-Point for Dec. 24 - WSJ"
+        },
+        {
           "fonte": "hn",
           "score": 0.0,
           "texto": "Security testing tripped Azure during mid-December Microsoft outages "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "What MCP servers tell your agent, December 2026 "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data On December 8, the page said:<p>&gt; What sets us apart is we do not train larg"
         }
       ]
     }
