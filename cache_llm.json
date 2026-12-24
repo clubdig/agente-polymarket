@@ -3310,38 +3310,38 @@
     }
   },
   "bitcoin|december|reach": {
-    "ts": 1797856818.2244425,
+    "ts": 1798156619.3401244,
     "resultado": {
-      "n": 35,
-      "score": -0.086,
-      "z": -0.102,
-      "p": 0.4538,
-      "confianca": 0.051,
+      "n": 46,
+      "score": -0.022,
+      "z": -0.028,
+      "p": 0.4862,
+      "confianca": 0.014,
       "top": [
         {
-          "fonte": "news",
-          "score": -1.6,
-          "texto": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic - Forbes"
-        },
-        {
-          "fonte": "news",
-          "score": 1.0,
-          "texto": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week - Yahoo Finance"
-        },
-        {
-          "fonte": "news",
+          "fonte": "hn",
           "score": -1.0,
-          "texto": "YouTuber-turned-boxer Jake Paul sells bitcoin at $82K amid crypto crash fears (BTC-USD) - Seeking Alpha"
+          "texto": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage "
         },
         {
-          "fonte": "news",
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage "
+        },
+        {
+          "fonte": "hn",
           "score": 0.9,
-          "texto": "Rival Bitcoin Quantum Upgrade Plans Converge, Split Over Bitcoin’s Current Signature Curve - Yahoo Tech"
+          "texto": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade "
         },
         {
-          "fonte": "news",
-          "score": 0.8,
-          "texto": "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic - The New York Times"
+          "fonte": "hn",
+          "score": 0.9,
+          "texto": "Notes on a design for a Bitcoin cryptography upgrade "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone' "
         }
       ]
     }
