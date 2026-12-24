@@ -1859,28 +1859,18 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1798031617.4660354,
+    "ts": 1798091475.5085816,
     "resultado": {
-      "n": 35,
-      "score": 0.026,
-      "z": 0.055,
-      "p": 0.5259,
-      "confianca": 0.027,
+      "n": 25,
+      "score": 0.016,
+      "z": 0.037,
+      "p": 0.5176,
+      "confianca": 0.018,
       "top": [
         {
-          "fonte": "news",
-          "score": -1.0,
-          "texto": "Bitcoin Outlook 2027: Will Prices Recover After the 2026 Crash? - Forbes"
-        },
-        {
-          "fonte": "news",
+          "fonte": "hn",
           "score": 0.9,
-          "texto": "Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto - Yahoo Finance"
-        },
-        {
-          "fonte": "news",
-          "score": 0.9,
-          "texto": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade - Bitcoin Magazine"
+          "texto": "Notes on a design for a Bitcoin cryptography upgrade "
         },
         {
           "fonte": "hn",
@@ -1890,7 +1880,17 @@
         {
           "fonte": "news",
           "score": 0.6,
-          "texto": "Bitcoin rises 6% to $47,580 - Reuters"
+          "texto": "Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy? - Barron's"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Security testing tripped Azure during mid-December Microsoft outages "
         }
       ]
     }
@@ -3527,6 +3527,43 @@
           "fonte": "hn",
           "score": 0.0,
           "texto": "Parallel Language Models via Variational Decoding "
+        }
+      ]
+    }
+  },
+  "cuba|december|strike": {
+    "ts": 1798091478.714461,
+    "resultado": {
+      "n": 41,
+      "score": 0.0,
+      "z": 0.0,
+      "p": 0.5,
+      "confianca": 0.0,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "The Stock Market Did Something This Fall That Only 8 Other Years Out of 76 Can Match. History Says How December Usually Ends. - The Motley Fool"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial - The Guardian"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Security testing tripped Azure during mid-December Microsoft outages "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "What MCP servers tell your agent, December 2026 "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data On December 8, the page said:<p>&gt; What sets us apart is we do not train larg"
         }
       ]
     }
