@@ -2866,28 +2866,18 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798055265.3952882,
+    "ts": 1798118586.167229,
     "resultado": {
-      "n": 45,
-      "score": 0.004,
-      "z": 0.01,
-      "p": 0.505,
-      "confianca": 0.005,
+      "n": 41,
+      "score": -0.005,
+      "z": -0.012,
+      "p": 0.4941,
+      "confianca": 0.006,
       "top": [
         {
           "fonte": "news",
-          "score": -0.9,
-          "texto": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show - Miami Herald"
-        },
-        {
-          "fonte": "news",
-          "score": 0.8,
-          "texto": "Commissioner seeks to reopen APS rate case after increase approved - AZ Family"
-        },
-        {
-          "fonte": "news",
-          "score": 0.8,
-          "texto": "Interest in Trump Gold Card fizzles with only three applicants fully approved as of August - NBC News"
+          "score": 1.0,
+          "texto": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters"
         },
         {
           "fonte": "news",
@@ -2895,9 +2885,19 @@
           "texto": "Democrats May Eliminate Interest On Student Loans And Ban Price Gouging, Says Top Senator - Forbes"
         },
         {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "El Niño to peak in January and remain ‘very strong’ for months, says UN agency - The Guardian"
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "Anthropic's guardrails against open science will rapidly increase AI risk "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Prevailing Wage Increases to Take Effect on Feb. 9, 2027 "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Eating blueberries increases blood flow to brain regions linked to cognition "
         }
       ]
     }
@@ -3495,12 +3495,12 @@
     }
   },
   "december|launch|variational": {
-    "ts": 1798055262.0631387,
+    "ts": 1798118589.1344287,
     "resultado": {
-      "n": 49,
-      "score": -0.027,
-      "z": -0.073,
-      "p": 0.4661,
+      "n": 46,
+      "score": -0.026,
+      "z": -0.072,
+      "p": 0.4665,
       "confianca": 0.036,
       "top": [
         {
@@ -3510,8 +3510,8 @@
         },
         {
           "fonte": "news",
-          "score": -0.6,
-          "texto": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe - Al Jazeera"
+          "score": -0.5,
+          "texto": "Key facts: CRCL target cut; Variational plans Omni move to Arc; CRCL commits to Variational - TradingView"
         },
         {
           "fonte": "hn",
