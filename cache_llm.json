@@ -2644,13 +2644,13 @@
     }
   },
   "against|december|military": {
-    "ts": 1798175670.639164,
+    "ts": 1798242240.7565773,
     "resultado": {
-      "n": 51,
+      "n": 52,
       "score": -0.033,
-      "z": -0.063,
-      "p": 0.4702,
-      "confianca": 0.032,
+      "z": -0.065,
+      "p": 0.4693,
+      "confianca": 0.033,
       "top": [
         {
           "fonte": "hn",
@@ -2665,17 +2665,17 @@
         {
           "fonte": "news",
           "score": -0.7,
-          "texto": "Judge Dismisses Lawsuit Against Trump Presidential Library - The New York Times"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
           "texto": "$100 Million Lawsuit Filed Against Mother of Bend School Shooter - The New York Times"
         },
         {
           "fonte": "hn",
-          "score": 0.0,
-          "texto": "Microsoft vulnerability affected Lithuanian Defence Ministry, military servers "
+          "score": -0.6,
+          "texto": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.1,
+          "texto": "The fall and rise of the American boarding house 21st December 2026 "
         }
       ]
     }
@@ -3162,38 +3162,38 @@
     }
   },
   "cuba|invade|u.s.": {
-    "ts": 1797636233.2048576,
+    "ts": 1798242236.7752528,
     "resultado": {
-      "n": 47,
-      "score": 0.013,
-      "z": 0.033,
-      "p": 0.516,
-      "confianca": 0.017,
+      "n": 51,
+      "score": 0.002,
+      "z": 0.005,
+      "p": 0.5025,
+      "confianca": 0.003,
       "top": [
         {
-          "fonte": "hn",
-          "score": -0.7,
-          "texto": "'China Shock' in 2000s led to mass layoffs. Can the U.S. better prepare for AI? "
-        },
-        {
-          "fonte": "hn",
+          "fonte": "news",
           "score": 0.7,
-          "texto": "Government-Run Healthcare Gains Majority Support in U.S. "
+          "texto": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial - The Guardian"
         },
         {
-          "fonte": "hn",
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Mexican president warns U.S. not to invade Cuba - CBS News"
+        },
+        {
+          "fonte": "news",
           "score": 0.6,
-          "texto": "U.S. population growth slows sharply as 17 states, Washington, D.C. see declines "
+          "texto": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade? - PBS"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Watchdog asked to probe the integrity of U.S. statistics under Trump "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Play /Bin/Sh Invaders "
+          "texto": "China Invades Taiwan Tower Defense "
         }
       ]
     }
