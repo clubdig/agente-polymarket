@@ -1859,13 +1859,13 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1798141727.0832176,
+    "ts": 1798204290.1591184,
     "resultado": {
-      "n": 33,
-      "score": 0.021,
-      "z": 0.026,
-      "p": 0.5127,
-      "confianca": 0.013,
+      "n": 35,
+      "score": -0.08,
+      "z": -0.097,
+      "p": 0.4559,
+      "confianca": 0.048,
       "top": [
         {
           "fonte": "hn",
@@ -1879,8 +1879,8 @@
         },
         {
           "fonte": "news",
-          "score": 1.0,
-          "texto": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report - Bitcoin Magazine"
+          "score": -1.0,
+          "texto": "Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash - Gizmodo"
         },
         {
           "fonte": "hn",
@@ -3564,6 +3564,43 @@
           "fonte": "hn",
           "score": 0.0,
           "texto": "Security testing tripped Azure during mid-December Microsoft outages "
+        }
+      ]
+    }
+  },
+  "election|lenchon|presidential": {
+    "ts": 1798204295.072425,
+    "resultado": {
+      "n": 33,
+      "score": 0.097,
+      "z": 0.149,
+      "p": 0.5647,
+      "confianca": 0.074,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": 1.7,
+          "texto": "Spain's conservatives win election as far-right surge reverberates across Europe "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.8,
+          "texto": "Conservative PP wins Spanish election "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.7,
+          "texto": "US Democrats Win Enough Seats Nationwide to End Presidential Electoral College "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Judge Dismisses Lawsuit Against Trump Presidential Library - The New York Times"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.7,
+          "texto": "Elon Musk Gave Record $486M to Super PACs in US Midterm Elections "
         }
       ]
     }
