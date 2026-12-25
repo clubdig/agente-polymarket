@@ -2644,38 +2644,38 @@
     }
   },
   "against|december|military": {
-    "ts": 1796605239.4050176,
+    "ts": 1798175670.639164,
     "resultado": {
-      "n": 59,
-      "score": -0.066,
-      "z": -0.148,
-      "p": 0.4355,
-      "confianca": 0.074,
+      "n": 51,
+      "score": -0.033,
+      "z": -0.063,
+      "p": 0.4702,
+      "confianca": 0.032,
       "top": [
         {
           "fonte": "hn",
           "score": -1.0,
-          "texto": "Google DeepMind Staffers Quit over Military AI as Drone CEO Warns of Risk "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.9,
-          "texto": "Can you beat 10 minutes on the 5th of December? "
-        },
-        {
-          "fonte": "news",
-          "score": -0.8,
-          "texto": "ASU fraternity leaders push back against deferred Greek life recruitment ban - FOX 10 Phoenix"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Ukraine's military losses fell by 25% over past 4 months, army chief Drapatyi says - The Kyiv Independent"
+          "texto": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage "
         },
         {
           "fonte": "news",
           "score": 0.7,
-          "texto": "Mack Wilson Sr.'s second INT against Joe Milton III seals Cardinals' Week 13 win over Eagles - NFL.com"
+          "texto": "Japan to boost support for US military bases by 50% - CNN"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Judge Dismisses Lawsuit Against Trump Presidential Library - The New York Times"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "$100 Million Lawsuit Filed Against Mother of Bend School Shooter - The New York Times"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Microsoft vulnerability affected Lithuanian Defence Ministry, military servers "
         }
       ]
     }
@@ -2866,19 +2866,14 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798118586.167229,
+    "ts": 1798175666.0757818,
     "resultado": {
-      "n": 41,
-      "score": -0.005,
-      "z": -0.012,
-      "p": 0.4941,
-      "confianca": 0.006,
+      "n": 45,
+      "score": -0.044,
+      "z": -0.118,
+      "p": 0.4472,
+      "confianca": 0.059,
       "top": [
-        {
-          "fonte": "news",
-          "score": 1.0,
-          "texto": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters"
-        },
         {
           "fonte": "news",
           "score": -0.8,
@@ -2891,13 +2886,18 @@
         },
         {
           "fonte": "hn",
-          "score": 0.0,
-          "texto": "Prevailing Wage Increases to Take Effect on Feb. 9, 2027 "
+          "score": -0.4,
+          "texto": "Anthropic's guardrails against open science will rapidly increase AI risk "
+        },
+        {
+          "fonte": "news",
+          "score": -0.4,
+          "texto": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show - Reuters"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Eating blueberries increases blood flow to brain regions linked to cognition "
+          "texto": "Show HN: Rustty Rabbit – Canary deployments for AMQP consumers I wanted to give a new consumer 1% of production traffic, even if I only had two workers running."
         }
       ]
     }
