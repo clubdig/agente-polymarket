@@ -3532,13 +3532,13 @@
     }
   },
   "cuba|december|strike": {
-    "ts": 1798141729.9692478,
+    "ts": 1798227329.567799,
     "resultado": {
-      "n": 42,
-      "score": -0.036,
-      "z": -0.062,
-      "p": 0.4708,
-      "confianca": 0.031,
+      "n": 45,
+      "score": -0.056,
+      "z": -0.099,
+      "p": 0.4548,
+      "confianca": 0.05,
       "top": [
         {
           "fonte": "hn",
@@ -3552,18 +3552,18 @@
         },
         {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial - The Guardian"
+          "score": -0.6,
+          "texto": "Liberman seeks criminal probe of Netanyahu over last-minute Iran strike directive - The Times of Israel"
         },
         {
-          "fonte": "news",
-          "score": -0.4,
-          "texto": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks | The 10-Point for Dec. 24 - WSJ"
+          "fonte": "hn",
+          "score": -0.1,
+          "texto": "The fall and rise of the American boarding house 21st December 2026 "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Security testing tripped Azure during mid-December Microsoft outages "
+          "texto": "The December 2026 Anomaly – Bangladesh's Banking Cyber Threats "
         }
       ]
     }
