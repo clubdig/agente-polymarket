@@ -1380,13 +1380,13 @@
     }
   },
   "ceasefire|continues|december": {
-    "ts": 1798260771.9043396,
+    "ts": 1798320478.5838308,
     "resultado": {
-      "n": 44,
-      "score": -0.041,
-      "z": -0.077,
-      "p": 0.4643,
-      "confianca": 0.038,
+      "n": 42,
+      "score": -0.002,
+      "z": -0.004,
+      "p": 0.4979,
+      "confianca": 0.002,
       "top": [
         {
           "fonte": "hn",
@@ -1395,23 +1395,23 @@
         },
         {
           "fonte": "news",
-          "score": -0.7,
-          "texto": "Investigation continues after woman shot dead inside Groveport warehouse - WSYX"
+          "score": 0.9,
+          "texto": "Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027 - CNET"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Tel Aviv temperature breaks 100-year record for late December, monitor says - The Times of Israel"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire - BBC"
         },
         {
           "fonte": "hn",
           "score": -0.1,
           "texto": "The fall and rise of the American boarding house 21st December 2026 "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "General Winter and Temptations of Ceasefire "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Oleshky Ceasefire Shows That Russia Can, but Won't End Civilian Suffering in Ukr "
         }
       ]
     }
@@ -3601,6 +3601,43 @@
           "fonte": "hn",
           "score": 0.7,
           "texto": "Elon Musk Gave Record $486M to Super PACs in US Midterm Elections "
+        }
+      ]
+    }
+  },
+  "cuban|december|regime": {
+    "ts": 1798320483.6956182,
+    "resultado": {
+      "n": 35,
+      "score": -0.057,
+      "z": -0.097,
+      "p": 0.4558,
+      "confianca": 0.049,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage "
+        },
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Soviet Disunion - Why Did The Communist Regime Collapse In The Soviet Union? "
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Tel Aviv temperature breaks 100-year record for late December, monitor says - The Times of Israel"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Citadel Securities Warns Credit 'Regime Shift' to Widen Spreads "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.1,
+          "texto": "The fall and rise of the American boarding house 21st December 2026 "
         }
       ]
     }
