@@ -1896,19 +1896,14 @@
     }
   },
   "nomination|presidential|republican": {
-    "ts": 1797965458.896315,
+    "ts": 1798284526.577841,
     "resultado": {
-      "n": 40,
-      "score": 0.002,
-      "z": 0.005,
-      "p": 0.5026,
-      "confianca": 0.003,
+      "n": 36,
+      "score": -0.006,
+      "z": -0.011,
+      "p": 0.4945,
+      "confianca": 0.006,
       "top": [
-        {
-          "fonte": "news",
-          "score": 1.0,
-          "texto": "Businesses rally behind Sotto after VP nomination - Inquirer.net"
-        },
         {
           "fonte": "hn",
           "score": -0.9,
@@ -1920,14 +1915,19 @@
           "texto": "US Democrats Win Enough Seats Nationwide to End Presidential Electoral College "
         },
         {
-          "fonte": "hn",
-          "score": -0.7,
-          "texto": "Musk backs away from MAGA after Republicans' midterm losses "
-        },
-        {
           "fonte": "news",
           "score": -0.7,
-          "texto": "'We probably got what we deserved': Iowa Republican reflects on GOP election losses - KGAN"
+          "texto": "Judge Dismisses Lawsuit Against Trump Presidential Library - The New York Times"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.7,
+          "texto": "Can AOC win the Democratic nomination? "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential "
         }
       ]
     }
@@ -3532,13 +3532,13 @@
     }
   },
   "cuba|december|strike": {
-    "ts": 1798227329.567799,
+    "ts": 1798284522.0964446,
     "resultado": {
       "n": 45,
-      "score": -0.056,
-      "z": -0.099,
-      "p": 0.4548,
-      "confianca": 0.05,
+      "score": -0.022,
+      "z": -0.04,
+      "p": 0.4808,
+      "confianca": 0.02,
       "top": [
         {
           "fonte": "hn",
@@ -3547,8 +3547,8 @@
         },
         {
           "fonte": "news",
-          "score": -0.8,
-          "texto": "Israeli strikes kill three in Gaza as children’s hospital generator fails - Al Jazeera"
+          "score": 0.7,
+          "texto": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz - Al Jazeera"
         },
         {
           "fonte": "news",
