@@ -1380,38 +1380,38 @@
     }
   },
   "ceasefire|continues|december": {
-    "ts": 1794065419.524346,
+    "ts": 1798260771.9043396,
     "resultado": {
-      "n": 43,
-      "score": -0.027,
-      "z": -0.05,
-      "p": 0.4761,
-      "confianca": 0.025,
+      "n": 44,
+      "score": -0.041,
+      "z": -0.077,
+      "p": 0.4643,
+      "confianca": 0.038,
       "top": [
         {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "Dan Campbell: Jack Campbell continues to improve, we owe it to him to prepare to win Sunday - NBC Sports"
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage "
         },
         {
           "fonte": "news",
           "score": -0.7,
-          "texto": "Investigation into fatal Rogers Park fire continues as community mourns the family of four - Chicago Tribune"
+          "texto": "Investigation continues after woman shot dead inside Groveport warehouse - WSYX"
         },
         {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "‘Ceasefire First’: Poland Warns Against US-Russia Deal on Europe’s Security - Kyiv Post"
+          "fonte": "hn",
+          "score": -0.1,
+          "texto": "The fall and rise of the American boarding house 21st December 2026 "
         },
         {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Track live river levels: Flood warning continues for St. Johns River - WKMG"
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "General Winter and Temptations of Ceasefire "
         },
         {
-          "fonte": "news",
-          "score": 0.56,
-          "texto": "Des Moines post office shooting suspect held without bond as investigation continues - WHO13.com"
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Oleshky Ceasefire Shows That Russia Can, but Won't End Civilian Suffering in Ukr "
         }
       ]
     }
@@ -1859,13 +1859,13 @@
     }
   },
   "bitcoin|december": {
-    "ts": 1798204290.1591184,
+    "ts": 1798260768.1564002,
     "resultado": {
-      "n": 35,
-      "score": -0.08,
-      "z": -0.097,
-      "p": 0.4559,
-      "confianca": 0.048,
+      "n": 37,
+      "score": -0.095,
+      "z": -0.118,
+      "p": 0.4474,
+      "confianca": 0.059,
       "top": [
         {
           "fonte": "hn",
