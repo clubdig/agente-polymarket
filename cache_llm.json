@@ -3162,24 +3162,14 @@
     }
   },
   "cuba|invade|u.s.": {
-    "ts": 1798242236.7752528,
+    "ts": 1798305926.0399911,
     "resultado": {
-      "n": 51,
-      "score": 0.002,
-      "z": 0.005,
-      "p": 0.5025,
-      "confianca": 0.003,
+      "n": 49,
+      "score": -0.012,
+      "z": -0.03,
+      "p": 0.4854,
+      "confianca": 0.015,
       "top": [
-        {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial - The Guardian"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Mexican president warns U.S. not to invade Cuba - CBS News"
-        },
         {
           "fonte": "news",
           "score": 0.6,
@@ -3191,9 +3181,19 @@
           "texto": "Watchdog asked to probe the integrity of U.S. statistics under Trump "
         },
         {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times"
+        },
+        {
           "fonte": "hn",
           "score": 0.0,
           "texto": "China Invades Taiwan Tower Defense "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Nova: Space Invaders 8-bit arcade shooter written in Odin and raylib "
         }
       ]
     }
@@ -3458,14 +3458,24 @@
     }
   },
   "election|mcentee|presidential": {
-    "ts": 1798070312.2252722,
+    "ts": 1798305929.5547926,
     "resultado": {
-      "n": 28,
-      "score": 0.05,
-      "z": 0.091,
-      "p": 0.5416,
-      "confianca": 0.045,
+      "n": 25,
+      "score": 0.036,
+      "z": 0.077,
+      "p": 0.5357,
+      "confianca": 0.038,
       "top": [
+        {
+          "fonte": "hn",
+          "score": 0.8,
+          "texto": "Trump critic Lula wins reelection in Brazil, securing fourth presidential term "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.8,
+          "texto": "Lula wins election after final votes tallied "
+        },
         {
           "fonte": "hn",
           "score": 0.7,
@@ -3473,23 +3483,13 @@
         },
         {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "South Georgia Democrat appeals ruling overturning his election win - WSB-TV"
+          "score": -0.7,
+          "texto": "Judge Dismisses Lawsuit Against Trump Presidential Library - The New York Times"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Influence campaign floods France with racist ads, before 2027 election "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Electricity Prices Based on Average Percentage Votes for Democrats in Elections "
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Veterans Group Says New York's Closed Election Primaries Shut Out 140,000 Vets, Joins Federal Lawsuit - Military.com"
         }
       ]
     }
