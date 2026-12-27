@@ -3162,19 +3162,14 @@
     }
   },
   "cuba|invade|u.s.": {
-    "ts": 1798359567.4814036,
+    "ts": 1798403136.3252525,
     "resultado": {
-      "n": 52,
-      "score": -0.05,
-      "z": -0.126,
-      "p": 0.444,
-      "confianca": 0.063,
+      "n": 50,
+      "score": -0.024,
+      "z": -0.063,
+      "p": 0.4703,
+      "confianca": 0.032,
       "top": [
-        {
-          "fonte": "news",
-          "score": -0.8,
-          "texto": "Israeli settlers invade Palestinian family's West Bank home, defying IDF ban - Haaretz"
-        },
         {
           "fonte": "news",
           "score": -0.6,
@@ -3186,14 +3181,19 @@
           "texto": "Watchdog asked to probe the integrity of U.S. statistics under Trump "
         },
         {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Steve Bannon warns Trump that MAGA has 'seen enough wars' as president ponders military action in Cuba - Daily Mail"
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "China Invades Taiwan Tower Defense "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "China Invades Taiwan Tower Defense "
+          "texto": "Nova: Space Invaders 8-bit arcade shooter written in Odin and raylib "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine "
         }
       ]
     }
