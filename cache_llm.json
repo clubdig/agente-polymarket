@@ -3532,13 +3532,13 @@
     }
   },
   "cuba|december|strike": {
-    "ts": 1798284522.0964446,
+    "ts": 1798334027.7365398,
     "resultado": {
-      "n": 45,
-      "score": -0.022,
-      "z": -0.04,
-      "p": 0.4808,
-      "confianca": 0.02,
+      "n": 47,
+      "score": -0.023,
+      "z": -0.055,
+      "p": 0.474,
+      "confianca": 0.027,
       "top": [
         {
           "fonte": "hn",
@@ -3546,24 +3546,24 @@
           "texto": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage "
         },
         {
+          "fonte": "hn",
+          "score": -0.8,
+          "texto": "Amazon strikes AI deal with Instinct, ending ban on outside bots "
+        },
+        {
           "fonte": "news",
           "score": 0.7,
-          "texto": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz - Al Jazeera"
+          "texto": "Three people die in ICE custody in December, marking grim record - The Guardian"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Josh Allen's tight-window strike to a sliding Shakir goes for 19-yard gain | Bills vs. Broncos - Buffalo Bills"
         },
         {
           "fonte": "news",
           "score": -0.6,
           "texto": "Liberman seeks criminal probe of Netanyahu over last-minute Iran strike directive - The Times of Israel"
-        },
-        {
-          "fonte": "hn",
-          "score": -0.1,
-          "texto": "The fall and rise of the American boarding house 21st December 2026 "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "The December 2026 Anomaly – Bangladesh's Banking Cyber Threats "
         }
       ]
     }
