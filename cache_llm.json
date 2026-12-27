@@ -3162,18 +3162,23 @@
     }
   },
   "cuba|invade|u.s.": {
-    "ts": 1798305926.0399911,
+    "ts": 1798359567.4814036,
     "resultado": {
-      "n": 49,
-      "score": -0.012,
-      "z": -0.03,
-      "p": 0.4854,
-      "confianca": 0.015,
+      "n": 52,
+      "score": -0.05,
+      "z": -0.126,
+      "p": 0.444,
+      "confianca": 0.063,
       "top": [
         {
           "fonte": "news",
-          "score": 0.6,
-          "texto": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade? - PBS"
+          "score": -0.8,
+          "texto": "Israeli settlers invade Palestinian family's West Bank home, defying IDF ban - Haaretz"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action - Time Magazine"
         },
         {
           "fonte": "hn",
@@ -3183,17 +3188,12 @@
         {
           "fonte": "news",
           "score": -0.6,
-          "texto": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate - The New York Times"
+          "texto": "Steve Bannon warns Trump that MAGA has 'seen enough wars' as president ponders military action in Cuba - Daily Mail"
         },
         {
           "fonte": "hn",
           "score": 0.0,
           "texto": "China Invades Taiwan Tower Defense "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Nova: Space Invaders 8-bit arcade shooter written in Odin and raylib "
         }
       ]
     }
@@ -3458,13 +3458,13 @@
     }
   },
   "election|mcentee|presidential": {
-    "ts": 1798305929.5547926,
+    "ts": 1798359570.4556124,
     "resultado": {
-      "n": 25,
-      "score": 0.036,
-      "z": 0.077,
-      "p": 0.5357,
-      "confianca": 0.038,
+      "n": 29,
+      "score": 0.038,
+      "z": 0.08,
+      "p": 0.5369,
+      "confianca": 0.04,
       "top": [
         {
           "fonte": "hn",
@@ -3489,7 +3489,7 @@
         {
           "fonte": "news",
           "score": -0.7,
-          "texto": "Veterans Group Says New York's Closed Election Primaries Shut Out 140,000 Vets, Joins Federal Lawsuit - Military.com"
+          "texto": "Federal judge dismisses lawsuit to block Trump’s presidential library in Florida - MS NOW"
         }
       ]
     }
