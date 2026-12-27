@@ -2866,33 +2866,33 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798175666.0757818,
+    "ts": 1798386863.314292,
     "resultado": {
-      "n": 45,
-      "score": -0.044,
-      "z": -0.118,
-      "p": 0.4472,
-      "confianca": 0.059,
+      "n": 41,
+      "score": 0.024,
+      "z": 0.038,
+      "p": 0.5182,
+      "confianca": 0.019,
       "top": [
         {
           "fonte": "news",
-          "score": -0.8,
-          "texto": "Democrats May Eliminate Interest On Student Loans And Ban Price Gouging, Says Top Senator - Forbes"
-        },
-        {
-          "fonte": "hn",
-          "score": -0.4,
-          "texto": "Anthropic's guardrails against open science will rapidly increase AI risk "
-        },
-        {
-          "fonte": "hn",
-          "score": -0.4,
-          "texto": "Anthropic's guardrails against open science will rapidly increase AI risk "
+          "score": 1.0,
+          "texto": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - Yahoo Finance"
         },
         {
           "fonte": "news",
-          "score": -0.4,
-          "texto": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show - Reuters"
+          "score": 0.7,
+          "texto": "Buffalo herds increase across Alberta as Indigenous-led treaty gains traction - CBC"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Increase in brown bear attacks as many Russian hunters fight in Ukraine - The Guardian"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "AI coding will increase your incident rate "
         },
         {
           "fonte": "hn",
@@ -3532,13 +3532,13 @@
     }
   },
   "cuba|december|strike": {
-    "ts": 1798334027.7365398,
+    "ts": 1798386859.7625058,
     "resultado": {
-      "n": 47,
-      "score": -0.023,
-      "z": -0.055,
-      "p": 0.474,
-      "confianca": 0.027,
+      "n": 45,
+      "score": -0.056,
+      "z": -0.138,
+      "p": 0.4394,
+      "confianca": 0.069,
       "top": [
         {
           "fonte": "hn",
@@ -3552,18 +3552,18 @@
         },
         {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "Three people die in ICE custody in December, marking grim record - The Guardian"
-        },
-        {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "Josh Allen's tight-window strike to a sliding Shakir goes for 19-yard gain | Bills vs. Broncos - Buffalo Bills"
-        },
-        {
-          "fonte": "news",
           "score": -0.6,
-          "texto": "Liberman seeks criminal probe of Netanyahu over last-minute Iran strike directive - The Times of Israel"
+          "texto": "Top House Democrat warns against Cuba strike: ‘A war of aggression is not the answer’ - The Washington Post"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.1,
+          "texto": "The fall and rise of the American boarding house 21st December 2026 "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "The December 2026 Anomaly – Bangladesh's Banking Cyber Threats "
         }
       ]
     }
