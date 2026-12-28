@@ -3162,38 +3162,38 @@
     }
   },
   "cuba|invade|u.s.": {
-    "ts": 1798403136.3252525,
+    "ts": 1798483194.7988966,
     "resultado": {
-      "n": 50,
-      "score": -0.024,
-      "z": -0.063,
-      "p": 0.4703,
-      "confianca": 0.032,
+      "n": 63,
+      "score": -0.073,
+      "z": -0.173,
+      "p": 0.4262,
+      "confianca": 0.087,
       "top": [
         {
           "fonte": "news",
+          "score": -1.4,
+          "texto": "Stocks fall after U.S. strikes Cuba; semiconductor names extend losses: Live updates - CNBC"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - AP News"
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba - WSJ"
+        },
+        {
+          "fonte": "news",
           "score": -0.6,
-          "texto": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action - Time Magazine"
+          "texto": "Trump warns new chip export bans could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress - To"
         },
         {
-          "fonte": "hn",
+          "fonte": "news",
           "score": -0.6,
-          "texto": "Watchdog asked to probe the integrity of U.S. statistics under Trump "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "China Invades Taiwan Tower Defense "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Nova: Space Invaders 8-bit arcade shooter written in Odin and raylib "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine "
+          "texto": "Trump says he ordered U.S. 'precision strike' on Cuba, but warns, 'We aren't finished': Live updates - Yahoo"
         }
       ]
     }
