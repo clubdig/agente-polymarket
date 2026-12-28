@@ -2755,38 +2755,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1798070308.486075,
+    "ts": 1798444035.3641434,
     "resultado": {
-      "n": 38,
-      "score": -0.061,
-      "z": -0.128,
-      "p": 0.4431,
-      "confianca": 0.064,
+      "n": 41,
+      "score": -0.01,
+      "z": -0.015,
+      "p": 0.4927,
+      "confianca": 0.007,
       "top": [
         {
           "fonte": "news",
+          "score": 1.0,
+          "texto": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - Yahoo Finance"
+        },
+        {
+          "fonte": "news",
           "score": -0.8,
-          "texto": "Democrats May Eliminate Interest On Student Loans And Ban Price Gouging, Says Top Senator - Forbes"
+          "texto": "Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline - ABC7 Chicago"
         },
         {
           "fonte": "news",
           "score": -0.6,
-          "texto": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New York Times"
-        },
-        {
-          "fonte": "news",
-          "score": -0.5,
-          "texto": "FAA to convene meeting to cut flights at San Diego airport, citing congestion - CNBC"
-        },
-        {
-          "fonte": "news",
-          "score": -0.4,
-          "texto": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show - Reuters"
+          "texto": "BOJ Flagged Concerns Over Weak Yen During December Meeting - Bloomberg.com"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Top-10 Ml papers I found interesting in 2026 "
+          "texto": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius? I am interested in trying out Google&#x27;s AI offerings for development purpose"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "The Death of Hatetris Things of Interest "
         }
       ]
     }
@@ -2866,13 +2866,13 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798386863.314292,
+    "ts": 1798444033.4177496,
     "resultado": {
-      "n": 41,
-      "score": 0.024,
-      "z": 0.038,
-      "p": 0.5182,
-      "confianca": 0.019,
+      "n": 42,
+      "score": 0.026,
+      "z": 0.039,
+      "p": 0.5189,
+      "confianca": 0.02,
       "top": [
         {
           "fonte": "news",
@@ -2881,23 +2881,23 @@
         },
         {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "Buffalo herds increase across Alberta as Indigenous-led treaty gains traction - CBC"
-        },
-        {
-          "fonte": "news",
           "score": -0.7,
           "texto": "Increase in brown bear attacks as many Russian hunters fight in Ukraine - The Guardian"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "AI coding will increase your incident rate "
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "India's Yes Bank rises as Japan's SMFG aims to increase stake - Reuters"
+        },
+        {
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Strong winds, flooding concerns increase across Maine Monday - WMTW"
         },
         {
           "fonte": "hn",
-          "score": 0.0,
-          "texto": "Show HN: Rustty Rabbit – Canary deployments for AMQP consumers I wanted to give a new consumer 1% of production traffic, even if I only had two workers running."
+          "score": -0.4,
+          "texto": "Can Fermented Foods Increase Your Risk of Stomach Cancer? [video] "
         }
       ]
     }
