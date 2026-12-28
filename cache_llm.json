@@ -2192,24 +2192,14 @@
     }
   },
   "democratic|nomination|presidential": {
-    "ts": 1797605081.770219,
+    "ts": 1798418427.9772718,
     "resultado": {
-      "n": 34,
-      "score": 0.029,
-      "z": 0.052,
-      "p": 0.5246,
-      "confianca": 0.026,
+      "n": 25,
+      "score": 0.056,
+      "z": 0.119,
+      "p": 0.5533,
+      "confianca": 0.06,
       "top": [
-        {
-          "fonte": "hn",
-          "score": 0.9,
-          "texto": "Schumer beats back challenge to keep US Senate Democratic leadership "
-        },
-        {
-          "fonte": "news",
-          "score": -0.8,
-          "texto": "Republican senator on LaNeve nomination fail: ‘Congress is tired of the Pete Hegseth Show’ - Military Times"
-        },
         {
           "fonte": "hn",
           "score": 0.7,
@@ -2221,9 +2211,19 @@
           "texto": "Can AOC win the Democratic nomination? "
         },
         {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential "
+        },
+        {
           "fonte": "news",
-          "score": -0.5,
-          "texto": "Parties defy NEC, insist on nomination fee cut - Radio Tamazuj"
+          "score": 0.0,
+          "texto": "\"presidential\" - Google News"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "Serbia's student-led movement declares victory in presidential election - BBC"
         }
       ]
     }
