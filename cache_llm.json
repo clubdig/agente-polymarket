@@ -3162,28 +3162,23 @@
     }
   },
   "cuba|invade|u.s.": {
-    "ts": 1798483194.7988966,
+    "ts": 1798540234.2236319,
     "resultado": {
-      "n": 63,
-      "score": -0.073,
-      "z": -0.173,
-      "p": 0.4262,
-      "confianca": 0.087,
+      "n": 59,
+      "score": -0.032,
+      "z": -0.081,
+      "p": 0.4624,
+      "confianca": 0.041,
       "top": [
         {
           "fonte": "news",
-          "score": -1.4,
-          "texto": "Stocks fall after U.S. strikes Cuba; semiconductor names extend losses: Live updates - CNBC"
+          "score": -0.8,
+          "texto": "Israeli settlers invade Palestinian family's West Bank home, defying IDF ban - Haaretz"
         },
         {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - AP News"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba - WSJ"
+          "fonte": "hn",
+          "score": 0.7,
+          "texto": "Dozens of New Polymarket accounts win bets on Cuba strikes "
         },
         {
           "fonte": "news",
@@ -3191,9 +3186,14 @@
           "texto": "Trump warns new chip export bans could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress - To"
         },
         {
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Trump warns strikes on Cuba may only be 'PHASE ONE' [video] "
+        },
+        {
           "fonte": "news",
           "score": -0.6,
-          "texto": "Trump says he ordered U.S. 'precision strike' on Cuba, but warns, 'We aren't finished': Live updates - Yahoo"
+          "texto": "Trump warns Cuba that US may go ‘all the way’ following overnight strikes | CNN Politics - CNN"
         }
       ]
     }
@@ -3638,6 +3638,43 @@
           "fonte": "hn",
           "score": -0.1,
           "texto": "The fall and rise of the American boarding house 21st December 2026 "
+        }
+      ]
+    }
+  },
+  "custody|december|leader": {
+    "ts": 1798540243.5370948,
+    "resultado": {
+      "n": 30,
+      "score": 0.023,
+      "z": 0.031,
+      "p": 0.515,
+      "confianca": 0.016,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.8,
+          "texto": "Ousted leader Sheikh Hasina fails to return to Bangladesh, where she faces a death sentence - CNN"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "2026 saw a record number of immigration detentions and deaths in ICE custody - NPR"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Three people die in ICE custody in December, marking grim record - The Guardian"
+        },
+        {
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "Opinion | Record deaths in ICE custody are a black eye for Trump that will never go away - MS NOW"
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "Your Daily Horoscope by Madame Clairevoyant: December 29, 2026 - The Cut"
         }
       ]
     }
