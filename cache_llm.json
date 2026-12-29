@@ -2755,38 +2755,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1798444035.3641434,
+    "ts": 1798510364.8366997,
     "resultado": {
-      "n": 41,
-      "score": -0.01,
-      "z": -0.015,
-      "p": 0.4927,
-      "confianca": 0.007,
+      "n": 36,
+      "score": 0.0,
+      "z": 0.0,
+      "p": 0.5,
+      "confianca": 0.0,
       "top": [
         {
           "fonte": "news",
-          "score": 1.0,
-          "texto": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - Yahoo Finance"
-        },
-        {
-          "fonte": "news",
-          "score": -0.8,
-          "texto": "Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline - ABC7 Chicago"
+          "score": 0.6,
+          "texto": "January weather outlook: Strong El Niño drives US pattern - The Weather Channel"
         },
         {
           "fonte": "news",
           "score": -0.6,
-          "texto": "BOJ Flagged Concerns Over Weak Yen During December Meeting - Bloomberg.com"
+          "texto": "BOJ Flagged Concerns Over Weak Yen During December Meeting - Bloomberg"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius? I am interested in trying out Google&#x27;s AI offerings for development purpose"
+          "texto": "Show HN: Vortex / Go (faster than rust) I (more like claude) made this vortex format implementation in Go and in my benchmark it&#x27;s faster than the rust one"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "The Death of Hatetris Things of Interest "
+          "texto": "Tell HN: Read more \"noob\" stories and comments Sometimes submissions from new accounts are more interesting than from old accounts. There&#x27;s a trick to view"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"interest\" - Google News"
         }
       ]
     }
@@ -2866,38 +2866,38 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798444033.4177496,
+    "ts": 1798510368.4603696,
     "resultado": {
-      "n": 42,
-      "score": 0.026,
-      "z": 0.039,
-      "p": 0.5189,
-      "confianca": 0.02,
+      "n": 41,
+      "score": 0.005,
+      "z": 0.01,
+      "p": 0.5052,
+      "confianca": 0.005,
       "top": [
         {
           "fonte": "news",
-          "score": 1.0,
-          "texto": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - Yahoo Finance"
-        },
-        {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Increase in brown bear attacks as many Russian hunters fight in Ukraine - The Guardian"
-        },
-        {
-          "fonte": "news",
           "score": 0.6,
-          "texto": "India's Yes Bank rises as Japan's SMFG aims to increase stake - Reuters"
-        },
-        {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "Strong winds, flooding concerns increase across Maine Monday - WMTW"
+          "texto": "January weather outlook: Strong El Niño drives US pattern - The Weather Channel"
         },
         {
           "fonte": "hn",
           "score": -0.4,
           "texto": "Can Fermented Foods Increase Your Risk of Stomach Cancer? [video] "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "AI coding will increase your incident rate "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "AI coding will increase your incident rate "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Show HN: Rustty Rabbit – Canary deployments for AMQP consumers I wanted to give a new consumer 1% of production traffic, even if I only had two workers running."
         }
       ]
     }
