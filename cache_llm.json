@@ -2755,38 +2755,38 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1798510364.8366997,
+    "ts": 1798569292.7065878,
     "resultado": {
-      "n": 36,
-      "score": 0.0,
-      "z": 0.0,
-      "p": 0.5,
-      "confianca": 0.0,
+      "n": 8,
+      "score": -0.1,
+      "z": -0.198,
+      "p": 0.4173,
+      "confianca": 0.04,
       "top": [
         {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "January weather outlook: Strong El Niño drives US pattern - The Weather Channel"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "BOJ Flagged Concerns Over Weak Yen During December Meeting - Bloomberg"
+          "fonte": "hn",
+          "score": -0.8,
+          "texto": "Greece to enforce social media ban for under-15s from January 2027 "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Show HN: Vortex / Go (faster than rust) I (more like claude) made this vortex format implementation in Go and in my benchmark it&#x27;s faster than the rust one"
+          "texto": "Age checks come to California and New York from January 2027 "
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Tell HN: Read more \"noob\" stories and comments Sometimes submissions from new accounts are more interesting than from old accounts. There&#x27;s a trick to view"
+          "texto": "Ask HN: How are you spending your 2x Claude usage? Anthropic has doubled usage limits on paid Claude plans until January 3:\nhttps:&#x2F;&#x2F;support.claude.com"
         },
         {
-          "fonte": "news",
+          "fonte": "hn",
           "score": 0.0,
-          "texto": "\"interest\" - Google News"
+          "texto": "January 2027 Updates to our Terms of Service "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Exchange Online to Start Blocking SMTP Basic Auth in January "
         }
       ]
     }
@@ -2866,18 +2866,18 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798510368.4603696,
+    "ts": 1798569269.2625515,
     "resultado": {
-      "n": 41,
-      "score": 0.005,
-      "z": 0.01,
-      "p": 0.5052,
-      "confianca": 0.005,
+      "n": 11,
+      "score": -0.109,
+      "z": -0.207,
+      "p": 0.4143,
+      "confianca": 0.057,
       "top": [
         {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "January weather outlook: Strong El Niño drives US pattern - The Weather Channel"
+          "fonte": "hn",
+          "score": -0.8,
+          "texto": "Greece to enforce social media ban for under-15s from January 2027 "
         },
         {
           "fonte": "hn",
@@ -2897,7 +2897,7 @@
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Show HN: Rustty Rabbit – Canary deployments for AMQP consumers I wanted to give a new consumer 1% of production traffic, even if I only had two workers running."
+          "texto": "Age checks come to California and New York from January 2027 "
         }
       ]
     }
