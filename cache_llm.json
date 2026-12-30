@@ -3384,38 +3384,38 @@
     }
   },
   "december|model|openai": {
-    "ts": 1797908603.5037127,
+    "ts": 1798589398.5326798,
     "resultado": {
-      "n": 51,
-      "score": -0.018,
-      "z": -0.034,
-      "p": 0.4838,
-      "confianca": 0.017,
+      "n": 44,
+      "score": 0.052,
+      "z": 0.126,
+      "p": 0.556,
+      "confianca": 0.063,
       "top": [
         {
           "fonte": "news",
-          "score": -0.5,
-          "texto": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals - AP News"
+          "score": 0.9,
+          "texto": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance"
         },
         {
           "fonte": "hn",
-          "score": -0.4,
-          "texto": "Anthropic AI R&D Risk Update: December 2026 [pdf] "
+          "score": 0.9,
+          "texto": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2 "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.48,
+          "texto": "Ask HN: GitHub suspended my student account 3 weeks ago, no human reply yet My GitHub account (bogrum) was suspended on December 7 without any warning or explan"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues) A very simple extension to solve edit&#x2F;write path, etc. problems with Gemma4 on Pi, un"
+          "texto": "Show HN: Gamingcouch.com a year later, party games with phones as controllers Hi HN!<p>Last December I posted GamingCouch.com here (<a href=\"https:&#x2F;&#x2F;n"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Claude's constitution – Our vision for Claude's character – December 2026 "
-        },
-        {
-          "fonte": "news",
-          "score": 0.0,
-          "texto": "\"december\" - Google News"
+          "texto": "Show HN: Stem Fission, a new music source separation model Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation mode"
         }
       ]
     }
