@@ -2755,13 +2755,13 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1798616406.8231418,
+    "ts": 1798667469.468049,
     "resultado": {
       "n": 37,
-      "score": 0.041,
-      "z": 0.065,
-      "p": 0.5307,
-      "confianca": 0.033,
+      "score": 0.038,
+      "z": 0.056,
+      "p": 0.5263,
+      "confianca": 0.028,
       "top": [
         {
           "fonte": "hn",
@@ -2770,8 +2770,13 @@
         },
         {
           "fonte": "news",
+          "score": -0.8,
+          "texto": "Oregon residents face new battery disposal ban starting January 1 - KTVZ"
+        },
+        {
+          "fonte": "news",
           "score": 0.7,
-          "texto": "China extends loan interest subsidy plans through 2027 to boost demand, investment - Reuters"
+          "texto": "Wrexham 'working hard' on January signings to boost push for Premier League - ESPN"
         },
         {
           "fonte": "news",
@@ -2780,13 +2785,8 @@
         },
         {
           "fonte": "news",
-          "score": 0.5,
-          "texto": "Higher interest on national debt leaves Congress less room to maneuver - Federal News Network"
-        },
-        {
-          "fonte": "news",
-          "score": 0.5,
-          "texto": "Singapore Households to Face Higher Power Bills From January - Bloomberg.com"
+          "score": 0.6,
+          "texto": "US stocks slip after Fed minutes hint at further interest rate rises - Financial Times"
         }
       ]
     }
@@ -2866,13 +2866,13 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798616402.7116616,
+    "ts": 1798667458.4867249,
     "resultado": {
-      "n": 31,
-      "score": 0.035,
-      "z": 0.056,
-      "p": 0.5264,
-      "confianca": 0.028,
+      "n": 44,
+      "score": 0.014,
+      "z": 0.02,
+      "p": 0.5099,
+      "confianca": 0.01,
       "top": [
         {
           "fonte": "hn",
@@ -2881,23 +2881,23 @@
         },
         {
           "fonte": "news",
+          "score": -0.8,
+          "texto": "Oregon residents face new battery disposal ban starting January 1 - KTVZ"
+        },
+        {
+          "fonte": "news",
           "score": 0.7,
-          "texto": "China extends loan interest subsidy plans through 2027 to boost demand, investment - Reuters"
+          "texto": "Wrexham 'working hard' on January signings to boost push for Premier League - ESPN"
+        },
+        {
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Maryland property tax assessments to rise 10.5% in 2027, signaling new property tax increases - CBS News"
         },
         {
           "fonte": "news",
           "score": 0.6,
           "texto": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027 - The Guardian"
-        },
-        {
-          "fonte": "news",
-          "score": 0.5,
-          "texto": "Higher interest on national debt leaves Congress less room to maneuver - Federal News Network"
-        },
-        {
-          "fonte": "news",
-          "score": 0.5,
-          "texto": "Singapore Households to Face Higher Power Bills From January - Bloomberg.com"
         }
       ]
     }
