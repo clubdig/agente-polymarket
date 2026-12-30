@@ -2755,13 +2755,13 @@
     }
   },
   "interest|january|meeting": {
-    "ts": 1798569292.7065878,
+    "ts": 1798616406.8231418,
     "resultado": {
-      "n": 8,
-      "score": -0.1,
-      "z": -0.198,
-      "p": 0.4173,
-      "confianca": 0.04,
+      "n": 37,
+      "score": 0.041,
+      "z": 0.065,
+      "p": 0.5307,
+      "confianca": 0.033,
       "top": [
         {
           "fonte": "hn",
@@ -2769,24 +2769,24 @@
           "texto": "Greece to enforce social media ban for under-15s from January 2027 "
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Age checks come to California and New York from January 2027 "
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "China extends loan interest subsidy plans through 2027 to boost demand, investment - Reuters"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Ask HN: How are you spending your 2x Claude usage? Anthropic has doubled usage limits on paid Claude plans until January 3:\nhttps:&#x2F;&#x2F;support.claude.com"
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027 - The Guardian"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "January 2027 Updates to our Terms of Service "
+          "fonte": "news",
+          "score": 0.5,
+          "texto": "Higher interest on national debt leaves Congress less room to maneuver - Federal News Network"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Exchange Online to Start Blocking SMTP Basic Auth in January "
+          "fonte": "news",
+          "score": 0.5,
+          "texto": "Singapore Households to Face Higher Power Bills From January - Bloomberg.com"
         }
       ]
     }
@@ -2866,13 +2866,13 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798569269.2625515,
+    "ts": 1798616402.7116616,
     "resultado": {
-      "n": 11,
-      "score": -0.109,
-      "z": -0.207,
-      "p": 0.4143,
-      "confianca": 0.057,
+      "n": 31,
+      "score": 0.035,
+      "z": 0.056,
+      "p": 0.5264,
+      "confianca": 0.028,
       "top": [
         {
           "fonte": "hn",
@@ -2880,24 +2880,24 @@
           "texto": "Greece to enforce social media ban for under-15s from January 2027 "
         },
         {
-          "fonte": "hn",
-          "score": -0.4,
-          "texto": "Can Fermented Foods Increase Your Risk of Stomach Cancer? [video] "
+          "fonte": "news",
+          "score": 0.7,
+          "texto": "China extends loan interest subsidy plans through 2027 to boost demand, investment - Reuters"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "AI coding will increase your incident rate "
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027 - The Guardian"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "AI coding will increase your incident rate "
+          "fonte": "news",
+          "score": 0.5,
+          "texto": "Higher interest on national debt leaves Congress less room to maneuver - Federal News Network"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Age checks come to California and New York from January 2027 "
+          "fonte": "news",
+          "score": 0.5,
+          "texto": "Singapore Households to Face Higher Power Bills From January - Bloomberg.com"
         }
       ]
     }
