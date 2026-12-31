@@ -1306,38 +1306,38 @@
     }
   },
   "ceasefire|continues|effective": {
-    "ts": 1798683198.9207947,
+    "ts": 1798741636.7230878,
     "resultado": {
-      "n": 40,
-      "score": 0.005,
-      "z": 0.009,
-      "p": 0.5047,
-      "confianca": 0.005,
+      "n": 39,
+      "score": -0.082,
+      "z": -0.154,
+      "p": 0.4333,
+      "confianca": 0.077,
       "top": [
-        {
-          "fonte": "news",
-          "score": 1.0,
-          "texto": "Wisconsin's measles outbreak continues to surge; more than 3,000 cases now reported this year - MPR News"
-        },
         {
           "fonte": "news",
           "score": -0.8,
           "texto": "Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in the US - No Film School"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Effective ML Revisited (2011) "
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Arkansas lawsuit against Snap continues despite settlement - K8 News | Jonesboro, Arkansas"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "The Effectiveness of Rr Chaos Mode: A Chromium Case Study "
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Maine enrollment in federal SNAP program continues to fall - The Portland Press Herald"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "Dario Amodei, Effective Altruism, and Who Decides for Humanity "
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "NWSR upgrades Advisory to Winter Storm Warning for Wind River Mountains, effective through Thursday night - County 10"
+        },
+        {
+          "fonte": "news",
+          "score": -0.4,
+          "texto": "C.H. Robinson touts effective risk management as 2027 insurance costs remain low (CHRW) - Seeking Alpha"
         }
       ]
     }
