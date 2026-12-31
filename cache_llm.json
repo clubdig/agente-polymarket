@@ -1306,38 +1306,38 @@
     }
   },
   "ceasefire|continues|effective": {
-    "ts": 1798031620.6033762,
+    "ts": 1798683198.9207947,
     "resultado": {
-      "n": 38,
-      "score": -0.053,
-      "z": -0.108,
-      "p": 0.4512,
-      "confianca": 0.054,
+      "n": 40,
+      "score": 0.005,
+      "z": 0.009,
+      "p": 0.5047,
+      "confianca": 0.005,
       "top": [
         {
           "fonte": "news",
-          "score": -1.4,
-          "texto": "Firearms Expert: Guns Are 98% Effective In Bear Attacks, Better Than Bear Spray - Cowboy State Daily"
+          "score": 1.0,
+          "texto": "Wisconsin's measles outbreak continues to surge; more than 3,000 cases now reported this year - MPR News"
         },
         {
           "fonte": "news",
-          "score": -0.6,
-          "texto": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia - CNBC"
-        },
-        {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "Serbia blast death toll rises to 20 as Russia continues to deny involvement - BBC"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Suspicious fire damages Hilliard Moose Lodge; reward offered as probe continues - WSYX"
+          "score": -0.8,
+          "texto": "Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in the US - No Film School"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "When Are Parallel Subagents Effective for Coding? An Empirical Study "
+          "texto": "Effective ML Revisited (2011) "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "The Effectiveness of Rr Chaos Mode: A Chromium Case Study "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Dario Amodei, Effective Altruism, and Who Decides for Humanity "
         }
       ]
     }
@@ -3675,6 +3675,43 @@
           "fonte": "news",
           "score": -0.5,
           "texto": "Your Daily Horoscope by Madame Clairevoyant: December 29, 2026 - The Cut"
+        }
+      ]
+    }
+  },
+  "december|invade|taiwan": {
+    "ts": 1798683203.671246,
+    "resultado": {
+      "n": 50,
+      "score": -0.065,
+      "z": -0.096,
+      "p": 0.4561,
+      "confianca": 0.048,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force - Fox News"
+        },
+        {
+          "fonte": "news",
+          "score": -1.0,
+          "texto": "F-16 crash: 2 Taiwanese military fighter jets catch fire after colliding on the ground at Tucson, Arizona International Airport - ABC7 New York"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.6,
+          "texto": "Fed's December meeting minutes show strong lean to more rate hikes "
+        },
+        {
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Trump warns new chip export bans could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress - To"
         }
       ]
     }
