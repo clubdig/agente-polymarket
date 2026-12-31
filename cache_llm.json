@@ -2866,13 +2866,13 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798667458.4867249,
+    "ts": 1798712244.9662793,
     "resultado": {
-      "n": 44,
-      "score": 0.014,
-      "z": 0.02,
-      "p": 0.5099,
-      "confianca": 0.01,
+      "n": 41,
+      "score": -0.059,
+      "z": -0.086,
+      "p": 0.4603,
+      "confianca": 0.043,
       "top": [
         {
           "fonte": "hn",
@@ -2885,9 +2885,9 @@
           "texto": "Oregon residents face new battery disposal ban starting January 1 - KTVZ"
         },
         {
-          "fonte": "news",
-          "score": 0.7,
-          "texto": "Wrexham 'working hard' on January signings to boost push for Premier League - ESPN"
+          "fonte": "hn",
+          "score": -0.7,
+          "texto": "The Depressing Loss of Feats This has to be the least interesting example of what would once have been a most interesting feat.<p>https:&#x2F;&#x2F;www.youtube."
         },
         {
           "fonte": "news",
