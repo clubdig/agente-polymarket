@@ -2866,13 +2866,13 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798761772.487107,
+    "ts": 1798820711.785335,
     "resultado": {
-      "n": 34,
-      "score": -0.018,
-      "z": -0.022,
-      "p": 0.4892,
-      "confianca": 0.011,
+      "n": 45,
+      "score": 0.022,
+      "z": 0.043,
+      "p": 0.5204,
+      "confianca": 0.021,
       "top": [
         {
           "fonte": "news",
@@ -2881,23 +2881,23 @@
         },
         {
           "fonte": "news",
-          "score": -1.0,
-          "texto": "Wife who was person of interest in husband's death killed in western NC crash during police chase - Queen City News"
+          "score": -0.8,
+          "texto": "Rhode Island's minimum wage increase, payday lending ban among laws taking effect in 2027 - WJAR"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.8,
+          "texto": "Greece to enforce social media ban for under-15s from January 2027 "
         },
         {
           "fonte": "news",
           "score": 0.6,
-          "texto": "Washington rent increase cap rises to 10% in 2027 - MyNorthwest.com"
+          "texto": "Duke Energy rates increase Friday; rates expected to rise 9% over the next 2 years - WRAL"
         },
         {
           "fonte": "news",
-          "score": -0.5,
-          "texto": "Marion County vehicle owners can delay a tax increase if they renew by Thursday night - WFYI"
-        },
-        {
-          "fonte": "news",
-          "score": -0.5,
-          "texto": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country - The Guardian"
+          "score": 0.6,
+          "texto": "Suez Canal to Increase Transit Surcharges in 2027 as Ship Volumes Rise - The Maritime Executive"
         }
       ]
     }
@@ -3749,6 +3749,43 @@
           "fonte": "news",
           "score": 0.0,
           "texto": "Falcons release Pearce after reported fight that injured Smith - theScore"
+        }
+      ]
+    }
+  },
+  "december|declare|millennium": {
+    "ts": 1798820717.1738071,
+    "resultado": {
+      "n": 51,
+      "score": 0.004,
+      "z": 0.01,
+      "p": 0.5047,
+      "confianca": 0.005,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "December 2026: How Much Leverage Survived the Crypto Crash Month "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.9,
+          "texto": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI "
+        },
+        {
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "Virginia becomes fifth US state to declare emergency amid rise of AI-driven cyberattacks - The Jerusalem Post"
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "LEGO Star Wars Millennium Falcon Gets One Final Price Cut Before Flying Into 2027 on Amazon - Kotaku"
+        },
+        {
+          "fonte": "news",
+          "score": 0.2,
+          "texto": "Virginia To Kansas: Five US States Declare AI-Driven Cyberattacks; What's Disrupted, Whose Data Is At Risk? - NDTV Profit"
         }
       ]
     }
