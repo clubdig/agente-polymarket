@@ -37,18 +37,18 @@
     }
   },
   "ceasefire|continues|through": {
-    "ts": 1798790045.2077668,
+    "ts": 1798842843.4319143,
     "resultado": {
-      "n": 43,
-      "score": -0.03,
-      "z": -0.061,
-      "p": 0.4713,
-      "confianca": 0.03,
+      "n": 42,
+      "score": -0.024,
+      "z": -0.049,
+      "p": 0.4768,
+      "confianca": 0.024,
       "top": [
         {
-          "fonte": "hn",
-          "score": 0.9,
-          "texto": "A GLP-1 for Problem Drinking Gets FDA Breakthrough Status "
+          "fonte": "news",
+          "score": -0.8,
+          "texto": "Trump signs legislation to ban Chinese cars through at least 2042 - CNBC"
         },
         {
           "fonte": "news",
@@ -57,18 +57,18 @@
         },
         {
           "fonte": "news",
-          "score": -0.8,
-          "texto": "Trump signs legislation to ban Chinese cars through at least 2042 - CNBC"
+          "score": 0.7,
+          "texto": "Derrick Henry continues climbing NFL rushing charts with record-breaking performance - AL.com"
         },
         {
           "fonte": "news",
-          "score": -0.6,
-          "texto": "Ukraine Continues Efforts to Sell Ragtag Fleet of Seized Ships - The Maritime Executive"
+          "score": -0.7,
+          "texto": "Nearly 10 inches of snow falls at Lee Canyon as storm continues into evening - KSNV"
         },
         {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "General Winter and Temptations of Ceasefire "
+          "fonte": "news",
+          "score": 0.6,
+          "texto": "The growth of Jameson Williams continues to impress Lions WR coach - MLive.com"
         }
       ]
     }
@@ -3680,13 +3680,13 @@
     }
   },
   "december|invade|taiwan": {
-    "ts": 1798790041.9449897,
+    "ts": 1798842846.0831952,
     "resultado": {
-      "n": 50,
+      "n": 48,
       "score": -0.044,
-      "z": -0.107,
-      "p": 0.4515,
-      "confianca": 0.054,
+      "z": -0.086,
+      "p": 0.4603,
+      "confianca": 0.043,
       "top": [
         {
           "fonte": "hn",
@@ -3695,23 +3695,23 @@
         },
         {
           "fonte": "news",
+          "score": 0.7,
+          "texto": "Iowa weather: December ends as one of Des Moines' warmest on record - KCCI"
+        },
+        {
+          "fonte": "news",
           "score": 0.6,
           "texto": "Roof rats invade St. George homes, damage gardens as numbers rise - KUTV"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congr"
         },
         {
           "fonte": "hn",
           "score": -0.6,
           "texto": "Pentagon warns China is gearing up for Taiwan "
-        },
-        {
-          "fonte": "hn",
-          "score": -0.6,
-          "texto": "Trump warns that chip export bill would make attack on Taiwan 'inevitable' "
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Pentagon warns China is gearing up for Taiwan - Politico"
         }
       ]
     }
