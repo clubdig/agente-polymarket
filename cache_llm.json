@@ -37,38 +37,38 @@
     }
   },
   "ceasefire|continues|through": {
-    "ts": 1793374871.1384397,
+    "ts": 1798790045.2077668,
     "resultado": {
       "n": 43,
-      "score": 0.009,
-      "z": 0.018,
-      "p": 0.5087,
-      "confianca": 0.009,
+      "score": -0.03,
+      "z": -0.061,
+      "p": 0.4713,
+      "confianca": 0.03,
       "top": [
         {
-          "fonte": "news",
-          "score": -0.7,
-          "texto": "Trump’s Effort to Assert Control Over Elections Continues, Despite Court Loss - The New York Times"
-        },
-        {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "US CDC says measles cases rise to 4,588 as outbreak continues - Reuters"
-        },
-        {
           "fonte": "hn",
-          "score": 0.5,
-          "texto": "Show HN: Sparse kernel delivering 36% higher training throughput I developed a custom GPU kernel in Triton to accelerate training with a sparse feed-forward net"
+          "score": 0.9,
+          "texto": "A GLP-1 for Problem Drinking Gets FDA Breakthrough Status "
+        },
+        {
+          "fonte": "news",
+          "score": -0.8,
+          "texto": "Trump signs legislation to ban Chinese cars through at least 2042 - Reuters"
+        },
+        {
+          "fonte": "news",
+          "score": -0.8,
+          "texto": "Trump signs legislation to ban Chinese cars through at least 2042 - CNBC"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Ukraine Continues Efforts to Sell Ragtag Fleet of Seized Ships - The Maritime Executive"
         },
         {
           "fonte": "hn",
           "score": 0.0,
-          "texto": "Trump rejects Iran's conditional ceasefire proposal "
-        },
-        {
-          "fonte": "hn",
-          "score": 0.0,
-          "texto": "More than 900 killed in Gaza this year despite ceasefire "
+          "texto": "General Winter and Temptations of Ceasefire "
         }
       ]
     }
@@ -3680,38 +3680,38 @@
     }
   },
   "december|invade|taiwan": {
-    "ts": 1798683203.671246,
+    "ts": 1798790041.9449897,
     "resultado": {
       "n": 50,
-      "score": -0.065,
-      "z": -0.096,
-      "p": 0.4561,
-      "confianca": 0.048,
+      "score": -0.044,
+      "z": -0.107,
+      "p": 0.4515,
+      "confianca": 0.054,
       "top": [
         {
-          "fonte": "news",
+          "fonte": "hn",
           "score": -1.0,
-          "texto": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force - Fox News"
+          "texto": "December 2026: How Much Leverage Survived the Crypto Crash Month "
         },
         {
           "fonte": "news",
-          "score": -1.0,
-          "texto": "F-16 crash: 2 Taiwanese military fighter jets catch fire after colliding on the ground at Tucson, Arizona International Airport - ABC7 New York"
+          "score": 0.6,
+          "texto": "Roof rats invade St. George homes, damage gardens as numbers rise - KUTV"
         },
         {
           "fonte": "hn",
-          "score": 0.6,
-          "texto": "Fed's December meeting minutes show strong lean to more rate hikes "
+          "score": -0.6,
+          "texto": "Pentagon warns China is gearing up for Taiwan "
         },
         {
-          "fonte": "news",
-          "score": 0.6,
-          "texto": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters"
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Trump warns that chip export bill would make attack on Taiwan 'inevitable' "
         },
         {
           "fonte": "news",
           "score": -0.6,
-          "texto": "Trump warns new chip export bans could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress - To"
+          "texto": "Pentagon warns China is gearing up for Taiwan - Politico"
         }
       ]
     }
