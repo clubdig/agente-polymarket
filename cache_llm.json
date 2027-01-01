@@ -2866,38 +2866,38 @@
     }
   },
   "increase|interest|january": {
-    "ts": 1798712244.9662793,
+    "ts": 1798761772.487107,
     "resultado": {
-      "n": 41,
-      "score": -0.059,
-      "z": -0.086,
-      "p": 0.4603,
-      "confianca": 0.043,
+      "n": 34,
+      "score": -0.018,
+      "z": -0.022,
+      "p": 0.4892,
+      "confianca": 0.011,
       "top": [
         {
-          "fonte": "hn",
-          "score": -0.8,
-          "texto": "Greece to enforce social media ban for under-15s from January 2027 "
+          "fonte": "news",
+          "score": 1.2,
+          "texto": "3 High-Yield Dividend Stocks to Buy for 2027 as Interest Rates Rise - The Motley Fool"
         },
         {
           "fonte": "news",
-          "score": -0.8,
-          "texto": "Oregon residents face new battery disposal ban starting January 1 - KTVZ"
-        },
-        {
-          "fonte": "hn",
-          "score": -0.7,
-          "texto": "The Depressing Loss of Feats This has to be the least interesting example of what would once have been a most interesting feat.<p>https:&#x2F;&#x2F;www.youtube."
+          "score": -1.0,
+          "texto": "Wife who was person of interest in husband's death killed in western NC crash during police chase - Queen City News"
         },
         {
           "fonte": "news",
           "score": 0.6,
-          "texto": "Maryland property tax assessments to rise 10.5% in 2027, signaling new property tax increases - CBS News"
+          "texto": "Washington rent increase cap rises to 10% in 2027 - MyNorthwest.com"
         },
         {
           "fonte": "news",
-          "score": 0.6,
-          "texto": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027 - The Guardian"
+          "score": -0.5,
+          "texto": "Marion County vehicle owners can delay a tax increase if they renew by Thursday night - WFYI"
+        },
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country - The Guardian"
         }
       ]
     }
@@ -3712,6 +3712,43 @@
           "fonte": "news",
           "score": -0.6,
           "texto": "Trump warns new chip export bans could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress - To"
+        }
+      ]
+    }
+  },
+  "affairs|december|reported": {
+    "ts": 1798761741.1202612,
+    "resultado": {
+      "n": 14,
+      "score": -0.036,
+      "z": -0.056,
+      "p": 0.4735,
+      "confianca": 0.02,
+      "top": [
+        {
+          "fonte": "news",
+          "score": -0.5,
+          "texto": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured - The Guardian"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "\"reported\" - Google News"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "Unattended death reported Thursday afternoon on Montana Avenue in Far East El Paso - KFOX"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "Possible tornado reported in Altadena - FOX 11 Los Angeles"
+        },
+        {
+          "fonte": "news",
+          "score": 0.0,
+          "texto": "Falcons release Pearce after reported fight that injured Smith - theScore"
         }
       ]
     }
