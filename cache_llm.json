@@ -3791,13 +3791,13 @@
     }
   },
   "change|january|leadership": {
-    "ts": 1798859245.4939735,
+    "ts": 1798912608.4367714,
     "resultado": {
-      "n": 47,
-      "score": -0.034,
-      "z": -0.082,
-      "p": 0.462,
-      "confianca": 0.041,
+      "n": 48,
+      "score": -0.017,
+      "z": -0.037,
+      "p": 0.482,
+      "confianca": 0.019,
       "top": [
         {
           "fonte": "hn",
@@ -3805,14 +3805,9 @@
           "texto": "Schumer beats back challenge to keep US Senate Democratic leadership "
         },
         {
-          "fonte": "hn",
-          "score": -0.8,
-          "texto": "Greece to enforce social media ban for under-15s from January 2027 "
-        },
-        {
           "fonte": "news",
           "score": -0.7,
-          "texto": "Idaho Falls Symphony announces new executive leadership team - East Idaho News"
+          "texto": "‘I wanted to change myself’: what’s behind China’s boom in weight-loss camps? - The Guardian"
         },
         {
           "fonte": "hn",
@@ -3823,6 +3818,11 @@
           "fonte": "hn",
           "score": -0.4,
           "texto": "AI Is Making Risk Tolerance a Core Leadership Skill "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Solitude and Leadership (2010) "
         }
       ]
     }
@@ -3897,6 +3897,43 @@
           "fonte": "hn",
           "score": -0.4,
           "texto": "AI Is Making Risk Tolerance a Core Leadership Skill "
+        }
+      ]
+    }
+  },
+  "iranian|march|regime": {
+    "ts": 1798912612.2079446,
+    "resultado": {
+      "n": 42,
+      "score": -0.052,
+      "z": -0.105,
+      "p": 0.4526,
+      "confianca": 0.052,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Soviet Disunion - Why Did The Communist Regime Collapse In The Soviet Union? "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Citadel Securities Warns Credit 'Regime Shift' to Widen Spreads "
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Xi Jinping Warns Corruption Could Bring Down Chinese Regime - Newsweek"
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Trump says Iranian Supreme Leader Khamenei is dead "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.0,
+          "texto": "Iranian Ayatollah Mojtaba Khamenei \"presumed\" to be dead "
         }
       ]
     }
