@@ -3680,13 +3680,13 @@
     }
   },
   "december|invade|taiwan": {
-    "ts": 1798842846.0831952,
+    "ts": 1798888115.0216446,
     "resultado": {
-      "n": 48,
-      "score": -0.044,
-      "z": -0.086,
-      "p": 0.4603,
-      "confianca": 0.043,
+      "n": 47,
+      "score": -0.047,
+      "z": -0.099,
+      "p": 0.4549,
+      "confianca": 0.05,
       "top": [
         {
           "fonte": "hn",
@@ -3695,23 +3695,23 @@
         },
         {
           "fonte": "news",
-          "score": 0.7,
-          "texto": "Iowa weather: December ends as one of Des Moines' warmest on record - KCCI"
-        },
-        {
-          "fonte": "news",
           "score": 0.6,
           "texto": "Roof rats invade St. George homes, damage gardens as numbers rise - KUTV"
-        },
-        {
-          "fonte": "news",
-          "score": -0.6,
-          "texto": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congr"
         },
         {
           "fonte": "hn",
           "score": -0.6,
           "texto": "Pentagon warns China is gearing up for Taiwan "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Trump warns that chip export bill would make attack on Taiwan 'inevitable' "
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Pentagon warns China is gearing up for Taiwan - Politico"
         }
       ]
     }
@@ -3860,6 +3860,43 @@
           "fonte": "news",
           "score": -0.6,
           "texto": "Xi Jinping Warns Corruption Could Bring Down Chinese Regime - Newsweek"
+        }
+      ]
+    }
+  },
+  "change|december|leadership": {
+    "ts": 1798888118.2993438,
+    "resultado": {
+      "n": 43,
+      "score": -0.042,
+      "z": -0.098,
+      "p": 0.4554,
+      "confianca": 0.049,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "December 2026: How Much Leverage Survived the Crypto Crash Month "
+        },
+        {
+          "fonte": "hn",
+          "score": 0.9,
+          "texto": "Schumer beats back challenge to keep US Senate Democratic leadership "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "‘I wanted to change myself’: what’s behind China’s boom in weight-loss camps? - The Guardian"
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Ex-CIA station chief warns regime change in Iran is ‘very difficult’ with airstrikes alone - Fox News"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "AI Is Making Risk Tolerance a Core Leadership Skill "
         }
       ]
     }
