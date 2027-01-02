@@ -3789,5 +3789,79 @@
         }
       ]
     }
+  },
+  "change|january|leadership": {
+    "ts": 1798859245.4939735,
+    "resultado": {
+      "n": 47,
+      "score": -0.034,
+      "z": -0.082,
+      "p": 0.462,
+      "confianca": 0.041,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": 0.9,
+          "texto": "Schumer beats back challenge to keep US Senate Democratic leadership "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.8,
+          "texto": "Greece to enforce social media ban for under-15s from January 2027 "
+        },
+        {
+          "fonte": "news",
+          "score": -0.7,
+          "texto": "Idaho Falls Symphony announces new executive leadership team - East Idaho News"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Tell HN: Cloudflare took our platform offline over one customer's phishing I run a small checkout platform. Businesses use it to sell tickets, memberships and p"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.4,
+          "texto": "AI Is Making Risk Tolerance a Core Leadership Skill "
+        }
+      ]
+    }
+  },
+  "cuban|january|regime": {
+    "ts": 1798859249.0560322,
+    "resultado": {
+      "n": 44,
+      "score": -0.082,
+      "z": -0.194,
+      "p": 0.4186,
+      "confianca": 0.097,
+      "top": [
+        {
+          "fonte": "hn",
+          "score": -1.0,
+          "texto": "Soviet Disunion - Why Did The Communist Regime Collapse In The Soviet Union? "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.8,
+          "texto": "Greece to enforce social media ban for under-15s from January 2027 "
+        },
+        {
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Tell HN: Cloudflare took our platform offline over one customer's phishing I run a small checkout platform. Businesses use it to sell tickets, memberships and p"
+        },
+        {
+          "fonte": "hn",
+          "score": -0.6,
+          "texto": "Citadel Securities Warns Credit 'Regime Shift' to Widen Spreads "
+        },
+        {
+          "fonte": "news",
+          "score": -0.6,
+          "texto": "Xi Jinping Warns Corruption Could Bring Down Chinese Regime - Newsweek"
+        }
+      ]
+    }
   }
 }
